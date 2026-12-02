@@ -131,5 +131,6 @@ and sequence comparisons (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.247389
 
 ## Contact
 
+Liu Haoan — haon.liu@outlook.com ORCID 0009-0008-1764-0908
 Wen Feng — wfeng@yulinu.edu.cn (corresponding author)
-Liu Haoan — ORCID 0009-0008-1764-0908
+
