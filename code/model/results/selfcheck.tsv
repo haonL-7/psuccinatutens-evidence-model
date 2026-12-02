@@ -1,6 +1,6 @@
 block	check	value	tolerance	status	note
-inputs	edges.tsv rows	23	=23	PASS	sha256 9d9cfecc3bb5a447
-inputs	assumptions.tsv rows	158	>0	PASS	sha256 d7c3c11f14c8a0b5
+inputs	edges.tsv rows	23	=23	PASS	sha256 ab7d2263edc20203
+inputs	assumptions.tsv rows	158	>0	PASS	sha256 b654a43dee9d63ea
 inputs	q_transfer read from assumptions.tsv	0.28	in [0.18,0.38]	PASS	no model constant holds this value
 inputs	prior values read from edges.tsv	0.8	matches file	PASS	edge E01
 double counting	edges whose prior basis overlaps their likelihood	0	=0	PASS	the same study never enters prior and likelihood of one edge

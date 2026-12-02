@@ -2,8 +2,8 @@ model3 -- conditional expected information gain: self-check
 ================================================================================================
 
 0. INPUTS (read-only; model2 is never written)
-   model2/edges.tsv                      sha256 9d9cfecc3bb5a44722e8fe4794a539cb285684b404d55142032f0b6c89073191
-   model2/assumptions.tsv                sha256 d7c3c11f14c8a0b557935cb288697d42042e9df088f916abb2a9a0289f36e225
+   model2/edges.tsv                      sha256 ab7d2263edc202034d2d82dce215bacad52b384cc9f7eb345c80f5dd03701b76
+   model2/assumptions.tsv                sha256 b654a43dee9d63ea1fc6d3f5f974ed839e00dcdddd5f8ce8918342cd72bf314a
    model2/model.py                       sha256 f300ca04f9f40c6fc1a7e4d1b6c71b073d94315bd4f8fc96388cf6ea48af7473
    model2/results/eig_by_claim_share.tsv sha256 c62969289839ef3c02901e67637684098c423cce0a8c800e7a8fe837b20bbb32
    model3/assumptions_addendum.tsv       sha256 e0e321fe9b9a1715dc714aa58addf0c96084a7526000f7651c98e9f33a17d7d9

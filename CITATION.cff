@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use the code, parameters or data tables in this repository, please cite this release."
 title: "Bayesian Evidence Synthesis and Experiment Prioritization for Phascolarctobacterium succinatutens as a Porcine Probiotic Candidate — evidence-value model and sequence comparisons"
-version: "3.0.5"
+version: "3.0.6"
 date-released: "2026-12-02"
 type: software
 license: MIT
@@ -21,7 +21,7 @@ keywords:
   - expected information gain
   - succinate metabolism
 doi: "10.5281/zenodo.24738929"   # concept DOI: always resolves to the newest version
-# version DOIs: v1.0.0 24738930 | v1.0.1 24739267 | v2.0.0 24746298 | v3.0.1 24747439 | v3.0.2 24748117 | v3.0.3 24748629 | v3.0.4 24748732 | v3.0.5 24750643
+# version DOIs: v1.0.0 24738930 | v1.0.1 24739267 | v2.0.0 24746298 | v3.0.1 24747439 | v3.0.2 24748117 | v3.0.3 24748629 | v3.0.4 24748732 | v3.0.5 24750643 | v3.0.6 xxxxxxxx
 # The manuscript cites the concept DOI so that it keeps resolving as versions are added.
 repository-code: "https://github.com/haonL-7/psuccinatutens-evidence-model"
 url: "https://github.com/haonL-7/psuccinatutens-evidence-model"

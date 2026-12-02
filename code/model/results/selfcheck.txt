@@ -1,7 +1,7 @@
 SELF-CHECK  (22/22 PASS)
 
-PASS   edges.tsv rows                                             23                           tol =23            sha256 9d9cfecc3bb5a447
-PASS   assumptions.tsv rows                                       158                          tol >0             sha256 d7c3c11f14c8a0b5
+PASS   edges.tsv rows                                             23                           tol =23            sha256 ab7d2263edc20203
+PASS   assumptions.tsv rows                                       158                          tol >0             sha256 b654a43dee9d63ea
 PASS   q_transfer read from assumptions.tsv                       0.28                         tol in [0.18,0.38]   no model constant holds this value
 PASS   prior values read from edges.tsv                           0.8                          tol matches file   edge E01
 PASS   edges whose prior basis overlaps their likelihood          0                            tol =0             the same study never enters prior and likelihood of one edge

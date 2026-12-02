@@ -22,7 +22,7 @@ POS = {
  "MYCax": (14.8, 1.05), "LIP": (17.0, 0.15),
 }
 ALIAS = {"MYC": "MYCax", "ARG": "MYCax", "FOXO": "MYCax", "ADIPO": "MYCax"}
-LAB = {"BARPIG": "barrier\n(porcine host)", "SCPP": "scp cluster\n(porcine)",
+LAB = {"BARPIG": "barrier\n(porcine host)", "SCPP": "scp genes\n(porcine)",
        "PATHS": "pathogen\nload", "PATHG": "pathogen\ngrowth", "INFL": "host\ninflammation",
        "PH": "luminal pH", "TJ": "tight\njunction", "LIP": "lipid",
        "MYCax": "MYC-Arg-FOXO3a axis\n(E20-E22)"}
