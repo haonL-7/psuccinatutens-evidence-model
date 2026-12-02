@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use the code, parameters or data tables in this repository, please cite this release."
-title: "Tiered Evidence Mapping of Phascolarctobacterium succinatutens Reveals Translational Bottlenecks in Porcine Probiotics — evidence-value model and sequence comparisons"
+title: "Bayesian Evidence Synthesis and Experiment Prioritization for Phascolarctobacterium succinatutens in Porcine Probiotics — evidence-value model and sequence comparisons"
 version: "1.0.0"
 date-released: "2026-12-02"
 type: software

@@ -1,12 +1,14 @@
 import csv, matplotlib
+from pathlib import Path
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-M = r"C:\Users\Administrator\Desktop\项目一\BM\Supplementary_Data_2\model\results"
-B = r"C:\Users\Administrator\Desktop\项目一\BM\Supplementary_Data_2\model\baseline_v1\results"
-C = r"C:\Users\Administrator\Desktop\项目一\BM\Supplementary_Data_2\conditional_eig\results"
-OUT = r"D:\DSH\desktop-temp\figs3"
-import os; os.makedirs(OUT, exist_ok=True)
+HERE = Path(__file__).resolve().parent
+M = str(HERE.parent / "model" / "results")
+B = str(HERE.parent / "model" / "baseline_v1" / "results")
+C = str(HERE.parent / "conditional_eig" / "results")
+OUT = str(HERE / "output")
+(HERE / "output").mkdir(exist_ok=True)
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"axes.linewidth":0.7})
 NAMES = {"D1":"D1 piglet mono-colonization","D2":"D2 propionate-mediation test","D3":"D3 segment perfusion","D4":"D4 longitudinal tracking","D5":"D5 in vitro competition"}
 def load(p):
@@ -55,7 +57,7 @@ for i, (lbl, v) in enumerate(bars):
 axB.set_xticks(x); axB.set_xticklabels([b[0] for b in bars], fontsize=7.5)
 axB.set_ylabel("bits", fontsize=7.5); axB.tick_params(labelsize=7)
 axB.set_title("B   D1 and D2 overlap: what the second adds after the first", fontsize=8.2, loc="left", pad=4)
-axB.text(0.99, 0.86, "D2 keeps 42% of its marginal gain after D1;\nD1 keeps 84% after D2", transform=axB.transAxes, ha="right", fontsize=6.8, va="top")
+axB.text(0.99, 0.86, "D2 keeps 41% of its marginal gain after D1;\nD1 keeps 84% after D2", transform=axB.transAxes, ha="right", fontsize=6.8, va="top")
 axB.set_ylim(0, max(v for _, v in bars) * 1.28)
 axC = fig.add_subplot(gs[2])
 top = list(reversed(freq[:6]))
@@ -69,6 +71,6 @@ axC.set_title('C   how often each ordering occurs under the registered ranges', 
 for i, r in enumerate(top):
     axC.text(float(r['share_pct']) + 1.0, i, '{:.1f}'.format(float(r['share_pct'])), va='center', fontsize=6.6)
 axC.set_xlim(0, max(float(r['share_pct']) for r in top) * 1.45)
-axC.text(0.99, 0.10, 'nominal ordering recurs in 23.6%\nD1 loses first place at \u03bb \u2264 0.579\nD3 and D4 invert in 70.3% of draws', transform=axC.transAxes, ha='right', va='bottom', fontsize=6.8)
-fig.savefig(OUT + r'\Figure5_priority.png', dpi=300, facecolor='white')
+axC.text(0.99, 0.10, 'nominal ordering recurs in 22.9%\nD1 loses first place at \u03bb \u2264 0.580\nD3 and D4 invert in 71.2% of draws', transform=axC.transAxes, ha='right', va='bottom', fontsize=6.8)
+fig.savefig(str(Path(OUT) / 'Figure5_priority.png'), dpi=300, facecolor='white')
 print("ok")

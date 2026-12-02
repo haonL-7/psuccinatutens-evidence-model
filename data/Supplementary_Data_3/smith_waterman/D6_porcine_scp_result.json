@@ -1,0 +1,60 @@
+{
+ "control": {
+  "scpA": {
+   "score": 3803.0,
+   "identity_pct": 100.0,
+   "aln_len": 731,
+   "qcov": 100.0,
+   "E": 0.0,
+   "strand": "-",
+   "frame": 1
+  },
+  "scpB": {
+   "score": 2576.0,
+   "identity_pct": 100.0,
+   "aln_len": 499,
+   "qcov": 100.0,
+   "E": 7.17794433657365e-292,
+   "strand": "+",
+   "frame": 1
+  },
+  "scpC": {
+   "score": 2669.0,
+   "identity_pct": 100.0,
+   "aln_len": 512,
+   "qcov": 100.0,
+   "E": 1.2111647467157565e-302,
+   "strand": "+",
+   "frame": 2
+  }
+ },
+ "porcine": {
+  "scpA": {
+   "score": 3803.0,
+   "identity_pct": 100.0,
+   "aln_len": 731,
+   "qcov": 100.0,
+   "E": 0.0,
+   "strand": "+",
+   "frame": 0
+  },
+  "scpB": {
+   "score": 2576.0,
+   "identity_pct": 100.0,
+   "aln_len": 499,
+   "qcov": 100.0,
+   "E": 7.596506545527788e-292,
+   "strand": "-",
+   "frame": 1
+  },
+  "scpC": {
+   "score": 2661.0,
+   "identity_pct": 99.8,
+   "aln_len": 512,
+   "qcov": 100.0,
+   "E": 1.0851007532138622e-301,
+   "strand": "-",
+   "frame": 2
+  }
+ }
+}
