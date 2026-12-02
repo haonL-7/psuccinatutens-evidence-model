@@ -1,0 +1,29 @@
+{
+  "title": "Bayesian Evidence Synthesis and Experiment Prioritization for Phascolarctobacterium succinatutens as a Porcine Probiotic Candidate: evidence-value model and sequence comparisons",
+  "description": "Code and data for a tiered evidence map and an information-value model. The model turns a 23-edge mechanism network and a 152-row assumption register into two quantities: the support of each conjunctive functional proposition, and the expected information gain of candidate porcine experiments. Two scripts reproduce the reported results and two generate the figures; each self-checks and prints the number of passing checks. A pre-update version of the model is included as a baseline. All probabilities are model outputs under the stated priors and network assumptions, not calibrated estimates of biological efficacy.",
+  "creators": [
+    {
+      "name": "Liu, Haoan",
+      "orcid": "0009-0008-1764-0908",
+      "affiliation": "Yulin University, Yulin, Shaanxi 719000, China"
+    },
+    {
+      "name": "Feng, Wen",
+      "orcid": "0000-0001-8485-5345",
+      "affiliation": "Yulin University, Yulin, Shaanxi 719000, China"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Phascolarctobacterium succinatutens",
+    "evidence assessment",
+    "porcine gut microbiome",
+    "expected information gain",
+    "succinate metabolism",
+    "probiotic candidate"
+  ],
+  "related_identifiers": [],
+  "language": "eng"
+}
