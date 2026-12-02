@@ -117,16 +117,17 @@ code: MIT.
 
 ## Citation
 
-Archived at Zenodo: **[10.5281/zenodo.24738930](https://doi.org/10.5281/zenodo.24738930)** — this is the concept DOI, which always
-resolves to the newest version.
+Archived at Zenodo: **[10.5281/zenodo.24738929](https://doi.org/10.5281/zenodo.24738929)**
+is the concept DOI and always resolves to the newest version; the version DOI of
+this release (v1.0.0) is **10.5281/zenodo.24738930**.
 
 ```
 Liu H, Feng W. Tiered Evidence Mapping of Phascolarctobacterium succinatutens
-Reveals Translational Bottlenecks in Porcine Probiotics — evidence-value model
+Reveals Translational Bottlenecks in Porcine Probiotics - evidence-value model
 and sequence comparisons (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24738930
 ```
 
-`CITATION.cff` in this repository carries the same metadata.
+`CITATION.cff` carries the concept DOI.
 
 ## Contact
 
