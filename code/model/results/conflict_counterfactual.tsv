@@ -1,0 +1,3 @@
+edge	treatment	aggregated_BF	posterior_p	claim_C3_posterior
+E23	sign-aware: the contradicting Level-3 result enters as (1-c)/(1-f) < 1	0.8529322944	0.4603148733	0.01547183354
+E23	NAIVE counterfactual: the same concordant LR applied to both Level-3 results	1.464818506	0.594290615	0.01997494759

@@ -1,0 +1,5 @@
+claim	label	posterior_mean_over_draws	p2.5	p97.5	min	max	nominal_value
+C1	Function 1: succinate scavenging / pathogen inhibition in the porcine gut	0.05596217458	0.01778624653	0.1475420252	0.01246592934	0.232206693	0.07233524439
+C2a	Function 2 (administration): strain administration improves barrier in the porcine host	0.4025328264	0.2739211519	0.5584032758	0.1901187978	0.6705701783	0.4104962814
+C2b	Function 2 (mediation, conditional-on-administration reading): the improvement is propionate-mediated, so it includes that administration works	0.02860648692	0.007564513404	0.07848375367	0.005383651174	0.1130002782	0.03570064879
+C3	Function 3: lipid deposition reduction via the MYC-arginine-FOXO3a axis in the porcine host	0.01309239055	0.005675843253	0.03149932936	0.00377673492	0.06143062875	0.01547183354

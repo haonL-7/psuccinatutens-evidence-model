@@ -1,0 +1,94 @@
+pair	role	claim	first_design	second_design	shared_edges	metric	value	unit	weighted_value	validity	source
+P12	reported_pair	C1	D1	D2	E18	forced_independence[doublecount]_martingale_residual	1.387778781e-17	probability		PASS	|E[P(C|y1,y2)] - P(C)| under the independence arithmetic: it is not a coherent Bayesian model, so it fails the identity a reportable EIG must satisfy
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_first)	0.02135001122	bits	0.00711595874	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_second)	1.110223025e-16	bits	3.700373341e-17	PASS	same on D2's 5 target edges
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_second|Y_first)	0	bits	0	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of E18
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_first|Y_second)	0.02135001122	bits	0.00711595874	PASS	mirror order, same joint
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_first,Y_second)	0.02135001122	bits	0.00711595874	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P12	reported_pair	C1	D1	D2	E18	overlap	1.110223025e-16	bits	3.700373341e-17	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P12	reported_pair	C1	D1	D2	E18	overlap_fraction_of_I_second		fraction		NA	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P12	reported_pair	C1	D1	D2	E18	I(C;Y_second|Y_first)_over_I(C;Y_second)		fraction		NA	how much of the second design's marginal gain survives the first design
+P12	reported_pair	C1	D1	D2	E18	forced_independence[identity]_cond_gain	1.110223025e-16	bits	3.700373341e-17	PASS	deliberate zero-overlap control, not a consequence of independence (counter-example: independent fair binary Y1,Y2 with C=Y1 XOR Y2 give I(C;Y2)=0 but I(C;Y2|Y1)=1 bit); in this construction it forces I(C;Y2|Y1)=I(C;Y2) and declares the overlap zero
+P12	reported_pair	C1	D1	D2	E18	forced_independence[doublecount]_joint	0.02135001122	bits	0.00711595874	PASS	product-marginals joint P1(y1)P2(y2), shared edge updated by both outcomes as independent evidence
+P12	reported_pair	C1	D1	D2	E18	forced_independence[doublecount]_cond_gain	0	bits	0	PASS	that joint's conditional gain, i.e. the number an independence assumption actually produces
+P12	reported_pair	C1	D1	D2	E18	forced_independence[doublecount]_inflation	0	bits	0	PASS	doublecount conditional gain minus the dependence-correct one
+P12	reported_pair	C2a	D1	D2	E18	forced_independence[doublecount]_martingale_residual	0.0210313571	probability		INFO	|E[P(C|y1,y2)] - P(C)| under the independence arithmetic: it is not a coherent Bayesian model, so it fails the identity a reportable EIG must satisfy
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_first)	0.4889104244	bits	0.08150136774	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_second)	0.1415824899	bits	0.02360180107	PASS	same on D2's 5 target edges
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_second|Y_first)	0.05065515672	bits	0.008444214625	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of E18
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_first|Y_second)	0.3979830912	bits	0.0663437813	PASS	mirror order, same joint
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_first,Y_second)	0.5395655811	bits	0.08994558237	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P12	reported_pair	C2a	D1	D2	E18	overlap	0.09092733319	bits	0.01515758644	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P12	reported_pair	C2a	D1	D2	E18	overlap_fraction_of_I_second	0.6422215999	fraction		PASS	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P12	reported_pair	C2a	D1	D2	E18	I(C;Y_second|Y_first)_over_I(C;Y_second)	0.3577784001	fraction		PASS	how much of the second design's marginal gain survives the first design
+P12	reported_pair	C2a	D1	D2	E18	forced_independence[identity]_cond_gain	0.1415824899	bits	0.02360180107	PASS	deliberate zero-overlap control, not a consequence of independence (counter-example: independent fair binary Y1,Y2 with C=Y1 XOR Y2 give I(C;Y2)=0 but I(C;Y2|Y1)=1 bit); in this construction it forces I(C;Y2|Y1)=I(C;Y2) and declares the overlap zero
+P12	reported_pair	C2a	D1	D2	E18	forced_independence[doublecount]_joint	0.4338890709	bits	0.07232930811	PASS	product-marginals joint P1(y1)P2(y2), shared edge updated by both outcomes as independent evidence
+P12	reported_pair	C2a	D1	D2	E18	forced_independence[doublecount]_cond_gain	0.06020167166	bits	0.01003561867	PASS	that joint's conditional gain, i.e. the number an independence assumption actually produces
+P12	reported_pair	C2a	D1	D2	E18	forced_independence[doublecount]_inflation	0.00954651494	bits	0.001591404041	PASS	doublecount conditional gain minus the dependence-correct one
+P12	reported_pair	C2b	D1	D2	E18	forced_independence[doublecount]_martingale_residual	0.001829086225	probability		INFO	|E[P(C|y1,y2)] - P(C)| under the independence arithmetic: it is not a coherent Bayesian model, so it fails the identity a reportable EIG must satisfy
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_first)	0.02762904772	bits	0.004605762255	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_second)	0.01697283656	bits	0.002829371854	PASS	same on D2's 5 target edges
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_second|Y_first)	0.01306202586	bits	0.00217743971	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of E18
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_first|Y_second)	0.02371823702	bits	0.003953830111	PASS	mirror order, same joint
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_first,Y_second)	0.04069107358	bits	0.006783201965	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P12	reported_pair	C2b	D1	D2	E18	overlap	0.0039108107	bits	0.0006519321437	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P12	reported_pair	C2b	D1	D2	E18	overlap_fraction_of_I_second	0.2304158581	fraction		PASS	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P12	reported_pair	C2b	D1	D2	E18	I(C;Y_second|Y_first)_over_I(C;Y_second)	0.7695841419	fraction		PASS	how much of the second design's marginal gain survives the first design
+P12	reported_pair	C2b	D1	D2	E18	forced_independence[identity]_cond_gain	0.01697283656	bits	0.002829371854	PASS	deliberate zero-overlap control, not a consequence of independence (counter-example: independent fair binary Y1,Y2 with C=Y1 XOR Y2 give I(C;Y2)=0 but I(C;Y2|Y1)=1 bit); in this construction it forces I(C;Y2|Y1)=I(C;Y2) and declares the overlap zero
+P12	reported_pair	C2b	D1	D2	E18	forced_independence[doublecount]_joint	0.02763210257	bits	0.004606271499	PASS	product-marginals joint P1(y1)P2(y2), shared edge updated by both outcomes as independent evidence
+P12	reported_pair	C2b	D1	D2	E18	forced_independence[doublecount]_cond_gain	0.01402387982	bits	0.002337780767	PASS	that joint's conditional gain, i.e. the number an independence assumption actually produces
+P12	reported_pair	C2b	D1	D2	E18	forced_independence[doublecount]_inflation	0.0009618539668	bits	0.0001603410563	PASS	doublecount conditional gain minus the dependence-correct one
+P12	reported_pair	C3	D1	D2	E18	forced_independence[doublecount]_martingale_residual	3.469446952e-18	probability		PASS	|E[P(C|y1,y2)] - P(C)| under the independence arithmetic: it is not a coherent Bayesian model, so it fails the identity a reportable EIG must satisfy
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_first)	0.01112862041	bits	0.003709169181	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_second)	0.001480768706	bits	0.0004935402096	PASS	same on D2's 5 target edges
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_second|Y_first)	0.001507864208	bits	0.0005025711405	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of E18
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_first|Y_second)	0.01115571591	bits	0.003718200112	PASS	mirror order, same joint
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_first,Y_second)	0.01263648461	bits	0.004211740322	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P12	reported_pair	C3	D1	D2	E18	overlap	-2.709550233e-05	bits	-9.030930927e-06	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P12	reported_pair	C3	D1	D2	E18	overlap_fraction_of_I_second	-0.0182982678	fraction		PASS	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P12	reported_pair	C3	D1	D2	E18	I(C;Y_second|Y_first)_over_I(C;Y_second)	1.018298268	fraction		PASS	how much of the second design's marginal gain survives the first design
+P12	reported_pair	C3	D1	D2	E18	forced_independence[identity]_cond_gain	0.001480768706	bits	0.0004935402096	PASS	deliberate zero-overlap control, not a consequence of independence (counter-example: independent fair binary Y1,Y2 with C=Y1 XOR Y2 give I(C;Y2)=0 but I(C;Y2|Y1)=1 bit); in this construction it forces I(C;Y2|Y1)=I(C;Y2) and declares the overlap zero
+P12	reported_pair	C3	D1	D2	E18	forced_independence[doublecount]_joint	0.01263648461	bits	0.004211740322	PASS	product-marginals joint P1(y1)P2(y2), shared edge updated by both outcomes as independent evidence
+P12	reported_pair	C3	D1	D2	E18	forced_independence[doublecount]_cond_gain	0.001507864208	bits	0.0005025711405	PASS	that joint's conditional gain, i.e. the number an independence assumption actually produces
+P12	reported_pair	C3	D1	D2	E18	forced_independence[doublecount]_inflation	-4.163336342e-17	bits	-1.387640003e-17	PASS	doublecount conditional gain minus the dependence-correct one
+P12	weighted	ALL	D1	D2	E18	weighted_total:I(C;Y_first)	0.09693225792	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:I(C;Y_second)	0.02692471313	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:I(C;Y_second|Y_first)	0.01112422548	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:I(C;Y_first|Y_second)	0.08113177027	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:I(C;Y_first,Y_second)	0.1080564834	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:overlap	0.01580048766	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:forced_independence[identity]_cond_gain	0.02692471313	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:forced_independence[doublecount]_joint	0.08826327867	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P12	weighted	ALL	D1	D2	E18	weighted_total:forced_independence[doublecount]_cond_gain	0.01287597057	bits		PASS	sum over C of claim_weight[C] (model2/assumptions.tsv) times the per-claim value
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_first)	0.02135001122	bits	0.00711595874	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_second)	0.008209205379	bits	0.002736128153	PASS	same on D3's 3 target edges
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_second|Y_first)	0.008456260456	bits	0.00281847161	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of no shared edge
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_first|Y_second)	0.0215970663	bits	0.007198302198	PASS	mirror order, same joint
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_first,Y_second)	0.02980627168	bits	0.00993443035	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P16	structure_check_pair	C1	D1	D3	none	overlap	-0.0002470550771	bits	-8.234345718e-05	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P16	structure_check_pair	C1	D1	D3	none	overlap_fraction_of_I_second	-0.0300948832	fraction		PASS	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P16	structure_check_pair	C1	D1	D3	none	I(C;Y_second|Y_first)_over_I(C;Y_second)	1.030094883	fraction		PASS	how much of the second design's marginal gain survives the first design
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_first)	0.4889104244	bits	0.08150136774	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_second)	3.330669074e-16	bits	5.552225346e-17	PASS	same on D3's 3 target edges
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_second|Y_first)	2.220446049e-16	bits	3.701483564e-17	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of no shared edge
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_first|Y_second)	0.4889104244	bits	0.08150136774	PASS	mirror order, same joint
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_first,Y_second)	0.4889104244	bits	0.08150136774	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P16	structure_check_pair	C2a	D1	D3	none	overlap	1.110223025e-16	bits	1.850741782e-17	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P16	structure_check_pair	C2a	D1	D3	none	overlap_fraction_of_I_second		fraction		NA	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P16	structure_check_pair	C2a	D1	D3	none	I(C;Y_second|Y_first)_over_I(C;Y_second)		fraction		NA	how much of the second design's marginal gain survives the first design
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_first)	0.02762904772	bits	0.004605762255	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_second)	0.0005892423565	bits	9.822670084e-05	PASS	same on D3's 3 target edges
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_second|Y_first)	0.000615461521	bits	0.0001025974355	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of no shared edge
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_first|Y_second)	0.02765526688	bits	0.00461013299	PASS	mirror order, same joint
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_first,Y_second)	0.02824450924	bits	0.00470835969	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P16	structure_check_pair	C2b	D1	D3	none	overlap	-2.621916445e-05	bits	-4.370734714e-06	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P16	structure_check_pair	C2b	D1	D3	none	overlap_fraction_of_I_second	-0.04449640145	fraction		PASS	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P16	structure_check_pair	C2b	D1	D3	none	I(C;Y_second|Y_first)_over_I(C;Y_second)	1.044496401	fraction		PASS	how much of the second design's marginal gain survives the first design
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_first)	0.01112862041	bits	0.003709169181	PASS	H(P(C)) - E_{Y_first}[H(P(C|y))] on D1's 4 target edges; same branch enumeration as model2/model.py::design_eig
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_second)	6.938893904e-17	bits	2.312733338e-17	PASS	same on D3's 3 target edges
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_second|Y_first)	1.387778781e-17	bits	4.625466676e-18	PASS	E_{Y1}[I(C;Y2|Y1=y)] = I(C;Y1,Y2) - I(C;Y1); joint conditioned on the state of no shared edge
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_first|Y_second)	0.01112862041	bits	0.003709169181	PASS	mirror order, same joint
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_first,Y_second)	0.01112862041	bits	0.003709169181	PASS	H(P(C)) - E_{joint}[H(P(C|y1,y2))]; the shared edge takes both likelihoods once each
+P16	structure_check_pair	C3	D1	D3	none	overlap	5.551115123e-17	bits	1.850186671e-17	PASS	co-information I(C;Y_first) - I(C;Y_first|Y_second) = I(C;Y_second) - I(C;Y_second|Y_first): the information the two designs share about C
+P16	structure_check_pair	C3	D1	D3	none	overlap_fraction_of_I_second		fraction		NA	overlap / I(C;Y_second); NA when I(C;Y_second) is zero within TOL_MART
+P16	structure_check_pair	C3	D1	D3	none	I(C;Y_second|Y_first)_over_I(C;Y_second)		fraction		NA	how much of the second design's marginal gain survives the first design

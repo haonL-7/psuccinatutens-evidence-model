@@ -1,0 +1,7 @@
+quantity	value	definition	note
+P(C2a) administration	0.4104962814	E03 & E18	reported posterior
+P(mediation mechanism alone)	0.08696948161	E04 & E05 & E06 & E11 & E12 & E15 & E13 & E14 & E16	the propionate-mediation edges without the administration edges; in the independent-edge caliber this conditioning adds nothing because the edge sets are disjoint
+P(C2b) as registered	0.03570064879	E03 & E18 & mediation	JOINT form: the mediation proposition is asserted about an improvement that is thereby asserted to exist
+P(C2b) - P(C2a)	-0.3747956326	check	must be <= 0 in every configuration; asserted in selfcheck
+P(mediation | administration), descriptive	0.08696948161	P(C2b)/P(C2a)	descriptive only; NOT an EIG input and NOT a claim belief
+v1's C2b	0	mediation chain without E18	admitted the state 'mediation holds, dosing fails' with support; withdrawn because it contradicted C2a instead of entailing it

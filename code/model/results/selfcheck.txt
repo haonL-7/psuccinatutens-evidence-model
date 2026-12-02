@@ -1,0 +1,41 @@
+SELF-CHECK  (22/22 PASS)
+
+PASS   edges.tsv rows                                             23                           tol =23            sha256 05c6380eece8bd8e
+PASS   assumptions.tsv rows                                       158                          tol >0             sha256 d7c3c11f14c8a0b5
+PASS   q_transfer read from assumptions.tsv                       0.28                         tol in [0.18,0.38]   no model constant holds this value
+PASS   prior values read from edges.tsv                           0.8                          tol matches file   edge E01
+PASS   edges whose prior basis overlaps their likelihood          0                            tol =0             the same study never enters prior and likelihood of one edge
+PASS   max repeats of one edge inside a claim                     1                            tol <=1            {'C1': 1, 'C2a': 1, 'C2b': 1, 'C3': 1}
+PASS   P(C2b) > P(C2a) at the nominal register                    -0.3747956325681487          tol <=0            C2b entails C2a by construction
+PASS   draws violating P(C2b) <= P(C2a)                           0                            tol =0             checked in all 1500 random draws
+PASS   configurations checked (normalisation, martingale, KL)     84532                        tol >0             each is one design x claim x configuration
+PASS   max |sum_y P(y) - 1|                                       4.440892098500626e-16        tol <=1e-12        
+PASS   max |E_y[P(C|y)] - P(C)|                                   2.220446049250313e-16        tol <=1e-10        posterior-mean consistency (martingale)
+PASS   max |EIG - E_y[KL(P_y||P_0)]|                              4.996003610813204e-16        tol <=1e-10        entropy difference equals expected KL in every configuration
+PASS   failed configurations                                      0                            tol =0             []
+PASS   minimum EIG over the nominal register                      0.0                          tol >=0            no floor is applied; a negative value would be reported as a failure
+PASS   clipping/truncation inside design_eig                      0                            tol =0             []
+PASS   max(0) lines that touch a computed information quantity    0                            tol =0             6 max(0) occurrences in total: the Frechet lower bound, the claim-weig
+PASS   conjunction claims whose independent-caliber value leaves  0                            tol =0             max(0, sum p - n + 1) <= P(AND) <= min(p)
+PASS   independent-caliber value below the Frechet lower bound    0                            tol =0             
+PASS   edges clipped at the nominal prior_scale                   0                            tol =0             clip range [0.01, 0.99]
+PASS   edges clipped at prior_scale = 1.30                        0                            tol reported       clipping is declared, not hidden
+PASS   tier counts recomputed from the study ledger               F1:{1: 2, 3: 1};F2:{3: 2, 2: tol =manuscript    matches the counts stated for Figure 3
+PASS   design parameters outside their own registered range       0                            tol =0             every nominal value sits inside its own registered range
+
+Validity coverage: 84532 (design, claim, configuration) triples were checked, over the nominal register, every one-at-a-time level and all 1500 random draws.
+max |sum_y P(y) - 1|      = 4.441e-16
+max |E_y[P(C|y)] - P(C)|  = 2.220e-16
+max |EIG - E_y KL|        = 4.996e-16
+min EIG (no floor)        = 0.000000 bits
+
+The weakest-link quantity is NOT an information measure: for an AND event it satisfies
+  max(0, sum_e p_e - n + 1) <= P(all) <= min_e p_e,
+and min_e p_e is the upper end, attained under perfect positive dependence. It is reported
+in claim_support.tsv as an upper bound and is used for no EIG and for no ranking.
+
+The study-correlated mixture is computed as a diagnostic and written to no table: it
+displaces the edge marginals rather than re-coupling the same ones, so it is not reported
+beside the independent value as an alternative dependence structure.
+
+Determinism: seed 20260101, mixture draws 1500, random draws 1500.

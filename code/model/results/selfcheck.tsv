@@ -1,0 +1,23 @@
+block	check	value	tolerance	status	note
+inputs	edges.tsv rows	23	=23	PASS	sha256 05c6380eece8bd8e
+inputs	assumptions.tsv rows	158	>0	PASS	sha256 d7c3c11f14c8a0b5
+inputs	q_transfer read from assumptions.tsv	0.28	in [0.18,0.38]	PASS	no model constant holds this value
+inputs	prior values read from edges.tsv	0.8	matches file	PASS	edge E01
+double counting	edges whose prior basis overlaps their likelihood	0	=0	PASS	the same study never enters prior and likelihood of one edge
+multilinearity	max repeats of one edge inside a claim	1	<=1	PASS	{'C1': 1, 'C2a': 1, 'C2b': 1, 'C3': 1}
+semantics	P(C2b) > P(C2a) at the nominal register	-0.3747956326	<=0	PASS	C2b entails C2a by construction
+semantics	draws violating P(C2b) <= P(C2a)	0	=0	PASS	checked in all 1500 random draws
+EIG validity	configurations checked (normalisation, martingale, KL)	84532	>0	PASS	each is one design x claim x configuration
+EIG validity	max |sum_y P(y) - 1|	4.440892099e-16	<=1e-12	PASS	
+EIG validity	max |E_y[P(C|y)] - P(C)|	2.220446049e-16	<=1e-10	PASS	posterior-mean consistency (martingale)
+EIG validity	max |EIG - E_y[KL(P_y||P_0)]|	4.996003611e-16	<=1e-10	PASS	entropy difference equals expected KL in every configuration
+EIG validity	failed configurations	0	=0	PASS	[]
+EIG validity	minimum EIG over the nominal register	0	>=0	PASS	no floor is applied; a negative value would be reported as a failure
+EIG validity	clipping/truncation inside design_eig	0	=0	PASS	[]
+EIG validity	max(0) lines that touch a computed information quantity	0	=0	PASS	6 max(0) occurrences in total: the Frechet lower bound, the claim-weight floor, and docstring text; none of them truncates a computed value
+support	conjunction claims whose independent-caliber value leaves the Frechet bracket	0	=0	PASS	max(0, sum p - n + 1) <= P(AND) <= min(p)
+support	independent-caliber value below the Frechet lower bound	0	=0	PASS	
+priors	edges clipped at the nominal prior_scale	0	=0	PASS	clip range [0.01, 0.99]
+priors	edges clipped at prior_scale = 1.30	0	reported	PASS	clipping is declared, not hidden
+ledger	tier counts recomputed from the study ledger	F1:{1: 2, 3: 1};F2:{3: 2, 2: 3, 1: 1};F3:{3: 2, 1: 1}	=manuscript	PASS	matches the counts stated for Figure 3
+register	design parameters outside their own registered range	0	=0	PASS	every nominal value sits inside its own registered range

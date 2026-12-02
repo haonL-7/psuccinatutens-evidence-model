@@ -1,0 +1,31 @@
+block	parameter	rank_pair	threshold_value	bracket_low	bracket_high	nominal_value	behaviour
+design transfer (lambda)	D1_lambda	D1 vs D2	0.5795817546	0.5795817546	0.5795817546	1	D1 ahead above the threshold, D2 below
+design transfer (lambda)	D3_lambda	D3 vs D4	0.5913323969	0.5913323969	0.5913323969	0.85	D3 ahead above the threshold, D4 below
+design transfer (lambda)	D4_lambda	D3 vs D4	0.7975670344	0.7975670344	0.7975670344	0.55	D3 ahead below the threshold, D4 above
+design transfer (lambda)	D5_lambda	D4 vs D5	0.4322553904	0.4322553904	0.4322553904	0.3	D4 ahead below the threshold, D5 above
+prior strength	prior_scale	D3 vs D4	0.4399603663	0.4399603663	0.4399603663	1	D3 ahead above the threshold, D4 below
+claim weights	claim_weight[C2a]	D4 vs D5	0.002015668617	0.002015668617	0.002015668617	0.1667	D4 ahead above the threshold, D5 below
+design transfer (lambda) [per unit cost]	D1_lambda	D1 vs D2	0.8523327243	0.8523327243	0.8523327243	1	D1 ahead above the threshold, D2 below
+relative cost [per unit cost]	D1_cost	D1 vs D2	90.00305542	90.00305542	90.00305542	60	D1 ahead below the threshold, D2 above
+relative cost [per unit cost]	D2_cost	D1 vs D2	16.66610087	16.66610087	16.66610087	25	D1 ahead above the threshold, D2 below
+design detection (c) [per unit cost]	D3_c[E07]	D3 vs D4	0.6554921461	0.6554921461	0.6554921461	0.75	D3 ahead above the threshold, D4 below
+design detection (c) [per unit cost]	D3_c[E07]	D3 vs D5	0.7239350273	0.7239350273	0.7239350273	0.75	D3 ahead above the threshold, D5 below
+design false positive (f) [per unit cost]	D3_f[E07]	D3 vs D5	0.1506561893	0.1506561893	0.1506561893	0.12	D3 ahead below the threshold, D5 above
+design transfer (lambda) [per unit cost]	D3_lambda	D3 vs D4	0.7210032346	0.7210032346	0.7210032346	0.85	D3 ahead above the threshold, D4 below
+design transfer (lambda) [per unit cost]	D3_lambda	D3 vs D5	0.8129179846	0.8129179846	0.8129179846	0.85	D3 ahead above the threshold, D5 below
+relative cost [per unit cost]	D3_cost	D3 vs D4	16.86214647	16.86214647	16.86214647	12	D3 ahead below the threshold, D4 above
+relative cost [per unit cost]	D3_cost	D3 vs D5	13.16419249	13.16419249	13.16419249	12	D3 ahead below the threshold, D5 above
+design detection (c) [per unit cost]	D4_c[E03]	D4 vs D5	0.6545875529	0.6545875529	0.6545875529	0.6	D4 ahead above the threshold, D5 below
+design transfer (lambda) [per unit cost]	D4_lambda	D3 vs D4	0.6516933021	0.6516933021	0.6516933021	0.55	D3 ahead below the threshold, D4 above
+design transfer (lambda) [per unit cost]	D4_lambda	D4 vs D5	0.6222911188	0.6222911188	0.6222911188	0.55	D4 ahead above the threshold, D5 below
+relative cost [per unit cost]	D4_cost	D3 vs D4	5.693225366	5.693225366	5.693225366	8	D3 ahead above the threshold, D4 below
+relative cost [per unit cost]	D4_cost	D4 vs D5	6.245559548	6.245559548	6.245559548	8	D4 ahead below the threshold, D5 above
+design detection (c) [per unit cost]	D5_c[E08]	D3 vs D5	0.7076313819	0.7076313819	0.7076313819	0.65	D3 ahead below the threshold, D5 above
+design transfer (lambda) [per unit cost]	D5_lambda	D3 vs D5	0.3141763587	0.3141763587	0.3141763587	0.3	D3 ahead below the threshold, D5 above
+design transfer (lambda) [per unit cost]	D5_lambda	D4 vs D5	0.265145637	0.265145637	0.265145637	0.3	D4 ahead below the threshold, D5 above
+relative cost [per unit cost]	D5_cost	D3 vs D5	2.734691098	2.734691098	2.734691098	3	D3 ahead above the threshold, D5 below
+relative cost [per unit cost]	D5_cost	D4 vs D5	3.842730153	3.842730153	3.842730153	3	D4 ahead above the threshold, D5 below
+prior strength [per unit cost]	prior_scale	D3 vs D4	0.7241973847	0.7241973847	0.7241973847	1	D3 ahead above the threshold, D4 below
+prior strength [per unit cost]	prior_scale	D4 vs D5	0.8156687725	0.8156687725	0.8156687725	1	D4 ahead below the threshold, D5 above
+claim weights [per unit cost]	claim_weight[C2a]	D3 vs D4	0.2905402804	0.2905402804	0.2905402804	0.1667	D3 ahead below the threshold, D4 above
+claim weights [per unit cost]	claim_weight[C2a]	D4 vs D5	0.2481643398	0.2481643398	0.2481643398	0.1667	D4 ahead above the threshold, D5 below

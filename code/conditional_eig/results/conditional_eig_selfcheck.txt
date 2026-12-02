@@ -1,0 +1,142 @@
+model3 -- conditional expected information gain: self-check
+================================================================================================
+
+0. INPUTS (read-only; model2 is never written)
+   model2/edges.tsv                      sha256 05c6380eece8bd8efe165deaac3548d7e964415fbe7af64c11c52484928bc1bd
+   model2/assumptions.tsv                sha256 d7c3c11f14c8a0b557935cb288697d42042e9df088f916abb2a9a0289f36e225
+   model2/model.py                       sha256 f300ca04f9f40c6fc1a7e4d1b6c71b073d94315bd4f8fc96388cf6ea48af7473
+   model2/results/eig_by_claim_share.tsv sha256 55baf2a9a96de1b979a061c49bce8994bf356992c7fefd8b5823c697f5a96c33
+   model3/assumptions_addendum.tsv       sha256 e0e321fe9b9a1715dc714aa58addf0c96084a7526000f7651c98e9f33a17d7d9
+   edges 23, observations 39, designs 5, claims 4, seed 20260101, MC draws 200000
+   tolerances reused from model2/model.py: normalisation 1e-12, martingale 1e-10, KL 1e-10
+   new numeric constants in model3: 0.  The pair, the shared-edge policy, both
+   independence reference readings, the MC draw count and its tolerance are rows of
+   assumptions_addendum.tsv; every other number still comes from model2's two TSVs.
+
+1. WHAT IS COMPUTED
+   I(C;Y_D2|Y_D1) = E_{Y_D1}[ I(C;Y_D2|Y_D1=y) ] = I(C;Y_D1,Y_D2) - I(C;Y_D1)
+   I(C;Y_D1|Y_D2) = I(C;Y_D1,Y_D2) - I(C;Y_D2)
+   overlap         = I(C;Y_D2) - I(C;Y_D2|Y_D1) = the co-information of (C;Y_D1;Y_D2)
+   information     = H(P(C)) - E_y[H(P(C|y))], same expression evaluator as model2
+
+2. HOW THE DEPENDENCE IS MODELLED
+   D1 targets {E03, E06, E18, E23};  D2 targets {E11, E12, E13, E17, E18}
+   shared target edges: E18   (the intersection, read off the two target sets)
+   P(y1,y2) = sum_b P(b) P(y1|b) P(y2|b) over the state b of the shared edges; each
+   design keeps its own tempered detection model on every target edge, so given b the
+   two outcomes are conditionally independent, and the shared edge takes BOTH
+   likelihoods once each in the posterior.  Neither outcome is an independent draw.
+   Conditioning on C instead of on b would be wrong as well: C is an AND over edges,
+   so given C even the designs' private measurements become dependent.
+   Dependence actually present in this pair: total variation between the joint and
+   the product of the margins = 0.248968 (max cell difference 0.002639).
+
+3. NUMBERS (bits; results/conditional_eig.tsv)
+   claim      w      I(C;Y1)      I(C;Y2)     I(C;Y2|Y1)     I(C;Y1|Y2)    I(C;Y1Y2)      overlap   ovlp%
+   C1   0.3333     0.021350     0.000000       0.000000       0.021350     0.021350     0.000000      NA
+   C2a  0.1667     0.488910     0.141582       0.050655       0.397983     0.539566     0.090927    64.2
+   C2b  0.1667     0.027629     0.016973       0.013062       0.023718     0.040691     0.003911    23.0
+   C3   0.3333     0.011129     0.001481       0.001508       0.011156     0.012636    -0.000027    -1.8
+   SUM  1.0000     0.096932     0.026925       0.011124       0.081132     0.108056     0.015800
+   (SUM = the weighted totals: sum_C claim_weight[C] * value_C; the same nine totals are
+   written to conditional_eig.tsv as weighted_total rows.)
+   where the weighted conditional gain comes from, and how much of each claim's own
+   second-design value survives the first design:
+     claim     w*I(Y2|Y1)      share      w*overlap overlap share
+     C1        0.00000000      0.0%     0.00000000      0.0%
+     C2a       0.00844421     75.9%     0.01515759     95.9%
+     C2b       0.00217744     19.6%     0.00065193      4.1%
+     C3        0.00050257      4.5%    -0.00000903     -0.1%
+   per-claim: P(C) and the range of the posterior claim probability over the joint
+     C1   P(C)=0.0723352444  P(C|y) in [0.015601, 0.125309]  H(C)=0.374579 bits
+     C2a  P(C)=0.4104962814  P(C|y) in [0.011612, 0.957617]  H(C)=0.976760 bits
+     C2b  P(C)=0.0357006488  P(C|y) in [0.000137, 0.241480]  H(C)=0.222220 bits
+     C3   P(C)=0.0154718335  P(C|y) in [0.000715, 0.067534]  H(C)=0.115198 bits
+
+4. DEPENDENCE EVIDENCE: the shared edge E18
+   aggregate posterior p(E18) = 0.5621466202
+   E[post(E18)] after D1 alone   = 0.5621466202
+   E[post(E18)] after D2 alone   = 0.5621466202
+   E[post(E18)] after both       = 0.5621466202   (equal to the aggregate: martingale)
+   the four joint cells for E18: the dependence is visible in P_joint, not in the margins
+     y1 y2             P_joint          P1*P2      post(E18)
+     1 1          0.0053940636   0.0036521493   0.9909131114
+     1 0          0.0019918160   0.0037337302   0.8708062935
+     0 1          0.0015251841   0.0032670984   0.3893918503
+     0 0          0.0050819923   0.0033400781   0.0379222638
+   Monte Carlo check of the same joint from the generative process (200000 draws):
+     claim     max|Phat-P|        d I(Y1)        d I(Y2)      d I(Y1Y2)     d I(Y2|Y1)
+     C1          4.444e-04     +5.454e-06     +5.551e-17     +5.454e-06     +0.000e+00
+     C2a         4.444e-04     +4.548e-04     +3.400e-04     +5.784e-04     +8.081e-05
+     C2b         4.444e-04     +2.761e-04     +5.583e-04     +5.959e-04     -2.951e-05
+     C3          4.444e-04     +4.757e-05     +5.881e-05     +9.235e-05     -6.942e-07
+
+5. FORCED-INDEPENDENCE COMPARISON (wrong on purpose)
+   claim      I(Y2|Y1)      identity   doublecount     inflation       overlap
+   C1         0.000000      0.000000      0.000000      0.000000      0.000000
+   C2a        0.050655      0.141582      0.060202      0.009547      0.090927
+   C2b        0.013062      0.016973      0.014024      0.000962      0.003911
+   C3         0.001508      0.001481      0.001508     -0.000000     -0.000027
+   identity    = the forced-independence answer at its weakest: conditional = marginal,
+                 i.e. the overlap is declared to be zero
+   doublecount = the same assertion carried through the arithmetic, which also lets the
+                 shared edge be updated twice as if it were two different edges
+   inflation   = doublecount conditional gain minus the dependence-correct one
+     claim martingale residual of the independence arithmetic
+     C1     1.388e-17
+     C2a    2.103e-02
+     C2b    1.829e-03
+     C3     3.469e-18
+   The weak reading is wrong by the whole overlap.  The strong reading is worse than
+   wrong: the double use of one edge's likelihood makes it an incoherent model, and the
+   residuals above are exactly where it stops being a distribution.  Where the claim
+   does not contain the shared edge the residual vanishes, as it must.
+   Note on sign: the overlap is a co-information, which can be negative but is bounded below by -H(C) and therefore by -1 bit for a binary claim.  A negative
+   value is complementarity, not an error, and it is never truncated here.
+
+6. CONSISTENCY CHECKS
+   checks run: 148   failed: 0
+   check (worst case over pairs and claims)                                   value tolerance 
+   MC: I(C;Y1) agrees                                                     4.548e-04     5e-03 PASS
+   MC: I(C;Y1,Y2) agrees                                                  5.959e-04     5e-03 PASS
+   MC: I(C;Y2) agrees                                                     5.583e-04     5e-03 PASS
+   MC: I(C;Y2|Y1) agrees                                                  8.081e-05     5e-03 PASS
+   MC: joint cell probabilities agree                                     4.444e-04     5e-03 PASS
+   MC: martingale E[P(C|y1,y2)] = P(C)                                    8.356e-04     5e-03 PASS
+   chain I(C;Y1)+I(C;Y2|Y1) = I(C;Y1,Y2)                                  0.000e+00     1e-10 PASS
+   chain I(C;Y2)+I(C;Y1|Y2) = I(C;Y1,Y2)                                  0.000e+00     1e-10 PASS
+   entropy difference = expected KL, conditional first|second             1.180e-16     1e-10 PASS
+   entropy difference = expected KL, conditional second|first             2.220e-16     1e-10 PASS
+   entropy difference = expected KL, first                                1.665e-16     1e-10 PASS
+   entropy difference = expected KL, joint                                1.665e-16     1e-10 PASS
+   entropy difference = expected KL, second                               2.463e-16     1e-10 PASS
+   first-order claim prob: joint route = own posterior                    3.331e-16     1e-10 PASS
+   joint is exactly the product of the margins                            0.000e+00     1e-10 PASS
+   joint marginal = first-design marginal                                 2.776e-17     1e-10 PASS
+   joint marginal = second-design marginal                                5.551e-17     1e-10 PASS
+   joint normalisation                                                    2.220e-16     1e-12 PASS
+   martingale E[P(C|y1,y2)] = P(C)                                        5.551e-17     1e-10 PASS
+   no quantity negative and nothing truncated                             0.000e+00     1e-10 PASS
+   second-order claim prob: joint route = own posterior                   3.331e-16     1e-10 PASS
+   symmetric pair identity (I1+C21) = (I2+C12)                            0.000e+00     1e-10 PASS
+
+   control against model2/results/eig_by_claim_share.tsv (must be the same numbers):
+     C1   I(C;Y_D1) = 0.0213500112  (model2 0.0213500112, diff +2.45e-12)   I(C;Y_D2) = 0.0000000000  (model2 0.0000000000, diff +1.11e-16)
+     C2a  I(C;Y_D1) = 0.4889104244  (model2 0.4889104244, diff -1.96e-11)   I(C;Y_D2) = 0.1415824899  (model2 0.1415824899, diff +9.00e-12)
+     C2b  I(C;Y_D1) = 0.0276290477  (model2 0.0276290477, diff +8.59e-14)   I(C;Y_D2) = 0.0169728366  (model2 0.0169728366, diff -3.37e-12)
+     C3   I(C;Y_D1) = 0.0111286204  (model2 0.0111286204, diff -3.70e-12)   I(C;Y_D2) = 0.0014807687  (model2 0.0014807687, diff -4.41e-13)
+
+   structural reference pairs (no shared target edge): the joint is then exactly the
+   product of the margins (checked), while the overlap need not be zero: conditioning on
+   an AND claim is itself a collider, so independent experiments still share a little
+   information through it, with either sign.  These lines show the size of that effect
+   and are the baseline against which the overlaps above should be read.
+
+   reference pair P16 (D1,D3): no shared target edge, so the joint is the product
+     claim       I(Y1)       I(Y2)    I(Y2|Y1)    I(Y1|Y2)     overlap
+     C1    0.02135001  0.00820921  0.00845626  0.02159707  -2.471e-04
+     C2a   0.48891042  0.00000000  0.00000000  0.48891042  +1.110e-16
+     C2b   0.02762905  0.00058924  0.00061546  0.02765527  -2.622e-05
+     C3    0.01112862  0.00000000  0.00000000  0.01112862  +5.551e-17
+
+7. VERDICT: ALL CHECKS PASS

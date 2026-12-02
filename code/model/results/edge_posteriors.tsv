@@ -1,0 +1,24 @@
+edge_id	from_node	to_node	relation_and_direction	proposition_type	prior_p	prior_range	aggregated_BF	posterior_p	n_observations	observations	prior_basis_studies	source_note
+E01	FIBER	FERM	promotes	process	0.8	0.65-0.95	1.014778325	0.8023369036	1	XIA+/MIXED_COMMUNITY/porcine	COY	Xiao 2021 (piglet, fibre->SCFA)
+E02	FERM	SUC	promotes	process	0.8	0.65-0.95	1.04826601	0.8074354577	2	ZHO+/MIXED_COMMUNITY/porcine;WAN+/ATTRIBUTABLE/porcine	COY	Zhou 2022 (succinate accumulation); Wang 2025 (analogue)
+E03	SUC	PS	promotes (substrate supply sustains colonization)	process	0.65	0.50-0.80	1.45754016	0.7302299197	2	LAN+/ATTRIBUTABLE/porcine;WAT+/IN_VITRO_STEP/biochem	COY	Lan 2025; Watanabe 2012
+E04	PS	SCP	carries the scp cluster: SEQUENCE PRESENT ONLY (no functional claim)	sequence	0.6	0.45-0.75	11.75324675	0.9463227605	1	GNM+/GENOME/biochem	WAT	Table S2: scpA/B/C reciprocal best hits 75.3-96.0% (sequence identity only; activity not assayed here)
+E05	SCP	SCPP	carries an orthologous cluster: SEQUENCE PRESENT ONLY (activity not established)	sequence	0.55	0.40-0.70	12.13793103	0.9368497459	1	D6SEQ+/ISOLATE_SEQ/biochem	none	ASSUMED: no scp analysis of the porcine isolate exists
+E06	SCPP	PRO	is an active succinate -> propionate pathway (methylmalonyl-CoA route; propionate actually produced)	activity	0.65	0.50-0.80	1.45754016	0.7302299197	2	WAT+/IN_VITRO_STEP/biochem;LAN+/ATTRIBUTABLE/porcine	none	Watanabe 2012 (pure culture); Lan 2025 (faecal propionate up)
+E07	PRO	PH	lowers (luminal pH)	association	0.65	0.50-0.80	1	0.65	0		none	ASSUMED: acidification not measured by any mapped study
+E08	PH	PATHS	suppresses (acid-intolerant pathogens)	association	0.6	0.45-0.75	1	0.6	0		none	background refs 9-11,24; not tiered
+E09	SUC	PATHG	supports (succinate is a pathogen carbon source; its depletion therefore suppresses)	mechanistic	0.6	0.45-0.75	1.023703	0.6056089506	2	SPI+/ATTRIBUTABLE/porcine;ZHO+/CORRELATION/porcine	none	Spiga 2017; Zhou 2022
+E10	SUC	INFL	promotes (succinate -> SUCNR1 inflammation, diarrhoea)	association	0.65	0.50-0.80	0.991	0.6479404516	1	ZHO+/CORRELATION/porcine	none	Zhou 2022; refs 1-3
+E11	PRO	GPR	activates (GPR43 / GPR41)	mechanistic	0.8	0.65-0.95	1.04224	0.8065374853	1	AND+/IN_VITRO_STEP/porcine	none	Andrani 2024; ref 26
+E12	GPR	NFKB	inhibits (beta-arrestin/cAMP -> NF-kB nuclear translocation down)	mechanistic	0.55	0.40-0.70	1.139345501	0.5820330014	2	AND+/IN_VITRO_STEP/porcine;LAN+/MECH_INFERRED/porcine	none	Andrani 2024; Lan 2025
+E13	PRO	HDAC	inhibits (HDAC inhibition)	mechanistic	0.65	0.50-0.80	1.09317	0.6699858235	1	LAN+/MECH_INFERRED/porcine	none	Lan 2025 (inferred)
+E14	HDAC	TJ	upregulates (tight-junction genes derepressed)	mechanistic	0.65	0.50-0.80	1.16531922	0.6839607821	2	TON+/ATTRIBUTABLE/porcine;LAN+/MECH_INFERRED/porcine	none	Tong 2016; Lan 2025
+E15	NFKB	TJ	upregulates	mechanistic	0.7	0.55-0.85	1.318436487	0.7546826064	4	XIA+/MIXED_COMMUNITY/porcine;TON+/ATTRIBUTABLE/porcine;AND+/IN_VITRO_STEP/porcine;LAN+/ATTRIBUTABLE/porcine	none	Xiao 2021; Tong 2016; Andrani 2024; Lan 2025
+E16	TJ	BAR	maintains (barrier integrity)	process	0.75	0.60-0.90	1.598963502	0.8274937229	4	XIA+/MIXED_COMMUNITY/porcine;TON+/ATTRIBUTABLE/porcine;HU+/ATTRIBUTABLE/porcine;LAN+/ATTRIBUTABLE/porcine	none	Xiao 2021; Tong 2016; Hu 2024; Lan 2025
+E17	PRO	BAR	protects (receptor-independent / aggregate propionate effect)	mechanistic	0.65	0.50-0.80	1.127446971	0.6767760441	3	XIA+/MIXED_COMMUNITY/porcine;TON+/ATTRIBUTABLE/porcine;AND+/IN_VITRO_STEP/porcine	none	Xiao 2021; Tong 2016; Andrani 2024
+E18	PS	BARPIG	improves (strain administration improves barrier in the porcine host)	process	0.45	0.30-0.60	1.569173891	0.5621466202	3	HU+/ATTRIBUTABLE/porcine;LAN+/ATTRIBUTABLE/porcine;HAL+/IN_VITRO_STEP/porcine	none	Hu 2024 (porcine isolate, germ-free mouse); Lan 2025; Haller 2026 (T84)
+E19	PRO	MYC	represses (HDAC inhibition -> MYC down)	mechanistic	0.55	0.40-0.70	1.09317	0.5719355221	1	LAN+/MECH_INFERRED/porcine	none	Lan 2025
+E20	MYC	ARG	lowers the brake on (SLC1A5/SLC38A5 derepressed -> arginine up)	mechanistic	0.6	0.45-0.75	1.09317	0.6211769653	1	LAN+/MECH_INFERRED/porcine	none	Lan 2025
+E21	ARG	FOXO	suppresses (PI3K/Akt/FOXO3a down)	mechanistic	0.5	0.35-0.65	1.09317	0.5222557174	1	LAN+/MECH_INFERRED/porcine	none	Lan 2025
+E22	FOXO	ADIPO	reduces (adipogenic gene expression down)	mechanistic	0.55	0.40-0.70	1.09317	0.5719355221	1	LAN+/MECH_INFERRED/porcine	none	Lan 2025
+E23	ADIPO	LIP	translates to (lower lipid deposition in the porcine host)	translation	0.5	0.35-0.65	0.8529322944	0.4603148733	3	LAN+/ATTRIBUTABLE/porcine;HU-/ATTRIBUTABLE/porcine;LI+/CORRELATION/porcine	none	Lan 2025 (+); Hu 2024 (-); Li 2025 (correlation, +)
