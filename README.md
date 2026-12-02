@@ -117,8 +117,16 @@ code: MIT.
 
 ## Citation
 
-See `CITATION.cff`. The DOI is minted at deposit time; the manuscript cites
-the concept DOI, which always resolves to the newest version.
+Archived at Zenodo: **[10.5281/zenodo.24738930](https://doi.org/10.5281/zenodo.24738930)** — this is the concept DOI, which always
+resolves to the newest version.
+
+```
+Liu H, Feng W. Tiered Evidence Mapping of Phascolarctobacterium succinatutens
+Reveals Translational Bottlenecks in Porcine Probiotics — evidence-value model
+and sequence comparisons (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24738930
+```
+
+`CITATION.cff` in this repository carries the same metadata.
 
 ## Contact
 

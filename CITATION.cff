@@ -20,9 +20,6 @@ keywords:
   - porcine gut microbiome
   - expected information gain
   - succinate metabolism
-# ---------------------------------------------------------------------------
-# TO FILL AFTER DEPOSIT (three lines, then commit as v1.0.0-doi if desired):
-#   doi: "10.5281/zenodo.XXXXXXX"          <- the CONCEPT DOI, not the version DOI
-#   repository-code: "https://github.com/<account>/psuccinatutens-evidence-model"
-#   url: "https://github.com/<account>/psuccinatutens-evidence-model"
-# ---------------------------------------------------------------------------
+doi: "10.5281/zenodo.24738930"
+repository-code: "https://github.com/haonL-7/psuccinatutens-evidence-model"
+url: "https://github.com/haonL-7/psuccinatutens-evidence-model"
