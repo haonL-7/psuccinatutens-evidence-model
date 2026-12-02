@@ -28,7 +28,7 @@ rows = [
       'Treg and IL-10 \u2191']),
     ('Evidence',
      ['Associative in pig; causal in mouse'],
-     ['Causal in mouse; heat-killed cells', '    equally effective']),
+     ['Causal in mouse; activity retained', '    after pasteurization']),
 ]
 
 fig = plt.figure(figsize=(WFIG, 3.55))
