@@ -3,7 +3,7 @@ E01	COY	XIA	none	PASS	fibre fermentation to SCFA is a general framework result; 
 E02	COY	WAN;ZHO	none	PASS	Bacteroidota succinate production and cross-feeding are framework results; COY is not used in any likelihood	ZHO also informs E09,E10
 E03	COY	LAN;WAT	none	PASS	substrate-supply cross-feeding is a framework prediction for this species pair; COY not used in any likelihood	LAN also informs E06,E12,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23;WAT also informs E06
 E04	WAT	GNM	none	PASS	the species description reports the cluster; WAT is NOT a likelihood input on this edge (it enters E03 and E06)	none
-E05	none	D6SEQ	none	PASS	no ortholog analysis of the porcine isolate exists in the mapped set	none
+E05	none	D6SEQ	none	PASS	no ortholog analysis existed when this prior was set; the D6 search enters as the likelihood, not the prior	none
 E06	none	LAN;WAT	none	PASS	the methylmalonyl-CoA route is textbook; no mapped study is used as prior basis on this edge	LAN also informs E03,E12,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23;WAT also informs E03
 E07	none	none	none	PASS	propionate is a weak acid that acidifies the lumen in general physiology; nothing in the mapped set is used as prior basis	none
 E08	none	none	none	PASS	background acid-suppression literature outside the map (refs 9-11,24)	none
