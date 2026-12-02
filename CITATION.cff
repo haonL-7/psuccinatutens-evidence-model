@@ -21,6 +21,6 @@ keywords:
   - expected information gain
   - succinate metabolism
 doi: "10.5281/zenodo.24738929"   # concept DOI: always resolves to the newest version
-# version DOI of v1.0.0: 10.5281/zenodo.24738930
+# version DOI of v1.0.1: 10.5281/zenodo.24739267
 repository-code: "https://github.com/haonL-7/psuccinatutens-evidence-model"
 url: "https://github.com/haonL-7/psuccinatutens-evidence-model"
