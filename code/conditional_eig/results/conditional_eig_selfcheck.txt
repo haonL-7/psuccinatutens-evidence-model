@@ -2,12 +2,12 @@ model3 -- conditional expected information gain: self-check
 ================================================================================================
 
 0. INPUTS (read-only; model2 is never written)
-   model2/edges.tsv                      sha256 05c6380eece8bd8efe165deaac3548d7e964415fbe7af64c11c52484928bc1bd
+   model2/edges.tsv                      sha256 9d9cfecc3bb5a44722e8fe4794a539cb285684b404d55142032f0b6c89073191
    model2/assumptions.tsv                sha256 d7c3c11f14c8a0b557935cb288697d42042e9df088f916abb2a9a0289f36e225
    model2/model.py                       sha256 f300ca04f9f40c6fc1a7e4d1b6c71b073d94315bd4f8fc96388cf6ea48af7473
-   model2/results/eig_by_claim_share.tsv sha256 55baf2a9a96de1b979a061c49bce8994bf356992c7fefd8b5823c697f5a96c33
+   model2/results/eig_by_claim_share.tsv sha256 c62969289839ef3c02901e67637684098c423cce0a8c800e7a8fe837b20bbb32
    model3/assumptions_addendum.tsv       sha256 e0e321fe9b9a1715dc714aa58addf0c96084a7526000f7651c98e9f33a17d7d9
-   edges 23, observations 39, designs 5, claims 4, seed 20260101, MC draws 200000
+   edges 23, observations 37, designs 5, claims 4, seed 20260101, MC draws 200000
    tolerances reused from model2/model.py: normalisation 1e-12, martingale 1e-10, KL 1e-10
    new numeric constants in model3: 0.  The pair, the shared-edge policy, both
    independence reference readings, the MC draw count and its tolerance are rows of
@@ -35,22 +35,22 @@ model3 -- conditional expected information gain: self-check
    claim      w      I(C;Y1)      I(C;Y2)     I(C;Y2|Y1)     I(C;Y1|Y2)    I(C;Y1Y2)      overlap   ovlp%
    C1   0.3333     0.021350     0.000000       0.000000       0.021350     0.021350     0.000000      NA
    C2a  0.1667     0.488910     0.141582       0.050655       0.397983     0.539566     0.090927    64.2
-   C2b  0.1667     0.027629     0.016973       0.013062       0.023718     0.040691     0.003911    23.0
+   C2b  0.1667     0.026594     0.016335       0.012556       0.022815     0.039150     0.003778    23.1
    C3   0.3333     0.011129     0.001481       0.001508       0.011156     0.012636    -0.000027    -1.8
-   SUM  1.0000     0.096932     0.026925       0.011124       0.081132     0.108056     0.015800
+   SUM  1.0000     0.096760     0.026818       0.011040       0.080981     0.107800     0.015778
    (SUM = the weighted totals: sum_C claim_weight[C] * value_C; the same nine totals are
    written to conditional_eig.tsv as weighted_total rows.)
    where the weighted conditional gain comes from, and how much of each claim's own
    second-design value survives the first design:
      claim     w*I(Y2|Y1)      share      w*overlap overlap share
      C1        0.00000000      0.0%     0.00000000      0.0%
-     C2a       0.00844421     75.9%     0.01515759     95.9%
-     C2b       0.00217744     19.6%     0.00065193      4.1%
-     C3        0.00050257      4.5%    -0.00000903     -0.1%
+     C2a       0.00844421     76.5%     0.01515759     96.1%
+     C2b       0.00209316     19.0%     0.00062983      4.0%
+     C3        0.00050257      4.6%    -0.00000903     -0.1%
    per-claim: P(C) and the range of the posterior claim probability over the joint
      C1   P(C)=0.0723352444  P(C|y) in [0.015601, 0.125309]  H(C)=0.374579 bits
      C2a  P(C)=0.4104962814  P(C|y) in [0.011612, 0.957617]  H(C)=0.976760 bits
-     C2b  P(C)=0.0357006488  P(C|y) in [0.000137, 0.241480]  H(C)=0.222220 bits
+     C2b  P(C)=0.0344140036  P(C|y) in [0.000133, 0.232778]  H(C)=0.216066 bits
      C3   P(C)=0.0154718335  P(C|y) in [0.000715, 0.067534]  H(C)=0.115198 bits
 
 4. DEPENDENCE EVIDENCE: the shared edge E18
@@ -68,14 +68,14 @@ model3 -- conditional expected information gain: self-check
      claim     max|Phat-P|        d I(Y1)        d I(Y2)      d I(Y1Y2)     d I(Y2|Y1)
      C1          4.444e-04     +5.454e-06     +5.551e-17     +5.454e-06     +0.000e+00
      C2a         4.444e-04     +4.548e-04     +3.400e-04     +5.784e-04     +8.081e-05
-     C2b         4.444e-04     +2.761e-04     +5.583e-04     +5.959e-04     -2.951e-05
+     C2b         4.444e-04     +2.692e-04     +5.444e-04     +5.841e-04     -2.806e-05
      C3          4.444e-04     +4.757e-05     +5.881e-05     +9.235e-05     -6.942e-07
 
 5. FORCED-INDEPENDENCE COMPARISON (wrong on purpose)
    claim      I(Y2|Y1)      identity   doublecount     inflation       overlap
    C1         0.000000      0.000000      0.000000      0.000000      0.000000
    C2a        0.050655      0.141582      0.060202      0.009547      0.090927
-   C2b        0.013062      0.016973      0.014024      0.000962      0.003911
+   C2b        0.012556      0.016335      0.013484      0.000928      0.003778
    C3         0.001508      0.001481      0.001508     -0.000000     -0.000027
    identity    = the forced-independence answer at its weakest: conditional = marginal,
                  i.e. the overlap is declared to be zero
@@ -85,7 +85,7 @@ model3 -- conditional expected information gain: self-check
      claim martingale residual of the independence arithmetic
      C1     1.388e-17
      C2a    2.103e-02
-     C2b    1.829e-03
+     C2b    1.763e-03
      C3     3.469e-18
    The weak reading is wrong by the whole overlap.  The strong reading is worse than
    wrong: the double use of one edge's likelihood makes it an incoherent model, and the
@@ -98,14 +98,14 @@ model3 -- conditional expected information gain: self-check
    checks run: 148   failed: 0
    check (worst case over pairs and claims)                                   value tolerance 
    MC: I(C;Y1) agrees                                                     4.548e-04     5e-03 PASS
-   MC: I(C;Y1,Y2) agrees                                                  5.959e-04     5e-03 PASS
-   MC: I(C;Y2) agrees                                                     5.583e-04     5e-03 PASS
+   MC: I(C;Y1,Y2) agrees                                                  5.841e-04     5e-03 PASS
+   MC: I(C;Y2) agrees                                                     5.444e-04     5e-03 PASS
    MC: I(C;Y2|Y1) agrees                                                  8.081e-05     5e-03 PASS
    MC: joint cell probabilities agree                                     4.444e-04     5e-03 PASS
    MC: martingale E[P(C|y1,y2)] = P(C)                                    8.356e-04     5e-03 PASS
    chain I(C;Y1)+I(C;Y2|Y1) = I(C;Y1,Y2)                                  0.000e+00     1e-10 PASS
    chain I(C;Y2)+I(C;Y1|Y2) = I(C;Y1,Y2)                                  0.000e+00     1e-10 PASS
-   entropy difference = expected KL, conditional first|second             1.180e-16     1e-10 PASS
+   entropy difference = expected KL, conditional first|second             1.110e-16     1e-10 PASS
    entropy difference = expected KL, conditional second|first             2.220e-16     1e-10 PASS
    entropy difference = expected KL, first                                1.665e-16     1e-10 PASS
    entropy difference = expected KL, joint                                1.665e-16     1e-10 PASS
@@ -123,7 +123,7 @@ model3 -- conditional expected information gain: self-check
    control against model2/results/eig_by_claim_share.tsv (must be the same numbers):
      C1   I(C;Y_D1) = 0.0213500112  (model2 0.0213500112, diff +2.45e-12)   I(C;Y_D2) = 0.0000000000  (model2 0.0000000000, diff +1.11e-16)
      C2a  I(C;Y_D1) = 0.4889104244  (model2 0.4889104244, diff -1.96e-11)   I(C;Y_D2) = 0.1415824899  (model2 0.1415824899, diff +9.00e-12)
-     C2b  I(C;Y_D1) = 0.0276290477  (model2 0.0276290477, diff +8.59e-14)   I(C;Y_D2) = 0.0169728366  (model2 0.0169728366, diff -3.37e-12)
+     C2b  I(C;Y_D1) = 0.0265935624  (model2 0.0265935624, diff -1.44e-12)   I(C;Y_D2) = 0.0163346654  (model2 0.0163346654, diff -1.39e-12)
      C3   I(C;Y_D1) = 0.0111286204  (model2 0.0111286204, diff -3.70e-12)   I(C;Y_D2) = 0.0014807687  (model2 0.0014807687, diff -4.41e-13)
 
    structural reference pairs (no shared target edge): the joint is then exactly the
@@ -136,7 +136,7 @@ model3 -- conditional expected information gain: self-check
      claim       I(Y1)       I(Y2)    I(Y2|Y1)    I(Y1|Y2)     overlap
      C1    0.02135001  0.00820921  0.00845626  0.02159707  -2.471e-04
      C2a   0.48891042  0.00000000  0.00000000  0.48891042  +1.110e-16
-     C2b   0.02762905  0.00058924  0.00061546  0.02765527  -2.622e-05
+     C2b   0.02659356  0.00056726  0.00059148  0.02661779  -2.422e-05
      C3    0.01112862  0.00000000  0.00000000  0.01112862  +5.551e-17
 
 7. VERDICT: ALL CHECKS PASS

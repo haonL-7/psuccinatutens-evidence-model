@@ -12,10 +12,10 @@ E10	none	ZHO	none	PASS	succinate-SUCNR1 background literature outside the map (r
 E11	none	AND	none	PASS	propionate is a canonical GPR43/GPR41 agonist (textbook pharmacology); AND enters only as likelihood	AND also informs E12,E15,E17
 E12	none	AND;LAN	none	PASS	direction of GPR43 -> NF-kB signalling is context dependent in the broader literature	AND also informs E11,E15,E17;LAN also informs E03,E06,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23
 E13	none	LAN	none	PASS	propionate is a weaker HDAC inhibitor than butyrate in the wider literature (refs 31,37)	LAN also informs E03,E06,E12,E14,E15,E16,E18,E19,E20,E21,E22,E23
-E14	none	LAN;TON	none	PASS	histone-deacetylase repression of tight-junction genes is a general mechanism outside the map	LAN also informs E03,E06,E12,E13,E15,E16,E18,E19,E20,E21,E22,E23;TON also informs E15,E16,E17
-E15	none	AND;LAN;TON;XIA	none	PASS	NF-kB -> tight-junction upregulation is a general inflammatory-epithelial mechanism outside the map	AND also informs E11,E12,E17;LAN also informs E03,E06,E12,E13,E14,E16,E18,E19,E20,E21,E22,E23;TON also informs E14,E16,E17;XIA also informs E01,E16,E17
-E16	none	HU;LAN;TON;XIA	none	PASS	tight-junction expression maintaining barrier integrity is textbook epithelial physiology	HU also informs E18,E23;LAN also informs E03,E06,E12,E13,E14,E15,E18,E19,E20,E21,E22,E23;TON also informs E14,E15,E17;XIA also informs E01,E15,E17
-E17	none	AND;TON;XIA	none	PASS	propionate barrier effects are reported broadly outside the map	AND also informs E11,E12,E15;TON also informs E14,E15,E16;XIA also informs E01,E15,E16
+E14	none	LAN	none	PASS	histone-deacetylase repression of tight-junction genes is a general mechanism outside the map	LAN also informs E03,E06,E12,E13,E15,E16,E18,E19,E20,E21,E22,E23
+E15	none	AND;LAN;XIA	none	PASS	NF-kB -> tight-junction upregulation is a general inflammatory-epithelial mechanism outside the map	AND also informs E11,E12,E17;LAN also informs E03,E06,E12,E13,E14,E16,E18,E19,E20,E21,E22,E23;XIA also informs E01,E16,E17
+E16	none	HU;LAN;TON;XIA	none	PASS	tight-junction expression maintaining barrier integrity is textbook epithelial physiology	HU also informs E18,E23;LAN also informs E03,E06,E12,E13,E14,E15,E18,E19,E20,E21,E22,E23;TON also informs E17;XIA also informs E01,E15,E17
+E17	none	AND;TON;XIA	none	PASS	propionate barrier effects are reported broadly outside the map	AND also informs E11,E12,E15;TON also informs E16;XIA also informs E01,E15,E16
 E18	none	HAL;HU;LAN	none	PASS	no porcine administration trial exists among the mapped studies	HU also informs E16,E23;LAN also informs E03,E06,E12,E13,E14,E15,E16,E19,E20,E21,E22,E23
 E19	none	LAN	none	PASS	HDAC -> MYC direction is contested in the wider literature	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E20,E21,E22,E23
 E20	none	LAN	none	PASS	MYC control of SLC amino-acid transporters is general tumour-metabolism background	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E19,E21,E22,E23
