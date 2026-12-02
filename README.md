@@ -134,3 +134,38 @@ and sequence comparisons. Zenodo. https://doi.org/10.5281/zenodo.24738929
 Liu Haoan — haon.liu@outlook.com ORCID 0009-0008-1764-0908
 Wen Feng — wfeng@yulinu.edu.cn (corresponding author)
 
+
+## Superseded analyses, kept for the record
+
+These were removed from the manuscript and from its Supplementary Information so
+that the submitted text states what the model now holds, without asking a reader
+to audit earlier drafts. They are recorded here because the corrections are part
+of how the model reached its present form.
+
+**The chain minimum was read as a probability.** An early version took the
+smallest edge posterior in a chain as the support of that chain, and on that
+basis reported the propionate-mediation proposition as the best supported of the
+four, at 0.789. A minimum over edges is only the Fréchet upper end, attainable
+under comonotone coupling; it is not the probability of a conjunction, and it
+cannot carry an information value. Under the present register the same
+proposition has bracket [0, 0.56] and independent-edge value 0.034, and the
+mediation chain ranks second of the three chained propositions.
+
+**A joint model that failed its own identity.** An attempt to build an expected
+gain directly on the chain minimum failed the posterior-mean consistency
+identity, with a residual of up to 0.16 in probability units. A study-correlated
+mixture was therefore not carried forward.
+
+**Priors that also entered their likelihood.** The first rebuild let a prior over
+an edge also enter that edge's likelihood. All four proposition posteriors fell
+once the priors stopped doubling as evidence; that fall follows from the
+background judgement adopted, not from any arithmetic necessity of removing the
+duplicate.
+
+**Two sequence claims that the measured values displaced.** The pduCDE panel
+originally reported the cluster as present in the type strain and absent from
+JCM 30894; measured BLAST+ values under the stated parameters show no pduC,
+pduD or pduE in either genome. The scp comparison was first made between two
+human-derived strains and treated as evidence for porcine strains; it is now
+reported directly from the porcine-derived isolate, at 98.9% average nucleotide
+identity to the type strain.
