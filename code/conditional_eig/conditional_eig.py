@@ -524,7 +524,7 @@ def main():
     A("   wrong: the double use of one edge's likelihood makes it an incoherent model, and the")
     A("   residuals above are exactly where it stops being a distribution.  Where the claim")
     A("   does not contain the shared edge the residual vanishes, as it must.")
-    A("   Note on sign: the overlap is a co-information and is not bounded below.  A negative")
+    A("   Note on sign: the overlap is a co-information, which can be negative but is bounded below by -H(C) and therefore by -1 bit for a binary claim.  A negative")
     A("   value is complementarity, not an error, and it is never truncated here.")
     A("")
     A("6. CONSISTENCY CHECKS")

@@ -724,9 +724,10 @@ def flip_thresholds(M, base, specs, metric="tot", block_suffix=""):
                         lo = mid
                     else:
                         hi = mid
+                beh = ("%s ahead below the threshold, %s above" % (a, b) if sgn > 0
+                       else "%s ahead above the threshold, %s below" % (a, b))
                 out.append([sp["block"] + block_suffix, sp["name"], "%s vs %s" % (a, b),
-                            0.5 * (lo + hi), lo, hi, sp["nominal"],
-                            "%s ahead below the threshold, %s above" % (a, b)])
+                            0.5 * (lo + hi), lo, hi, sp["nominal"], beh])
     return out
 
 
