@@ -277,6 +277,8 @@ def load_model():
                    (re.match(r"^(D[0-9]+)_name$", k).group(1) for k in reg.order
                     if re.match(r"^(D[0-9]+)_name$", k))})
     for did in dids:
+        if ("%s_completed" % did) in reg.rows and float(reg.num("%s_completed" % did)) >= 1:
+            continue
         tg = []
         for k in reg.order:
             m = re.match(r"^%s_c\[(E[0-9]+[a-z]?)\]$" % did, k)
@@ -1005,12 +1007,12 @@ def run_all():
         cfg = evaluate(M, designs=ds_with(**kw)) if kw else base
         rows2.append([label, ";".join("%s:%s" % (d, cfg["tot"][d]) for d in cfg["order"]),
                       ">".join(cfg["order"]), cfg["per_cost"] and ">".join(cfg["order_c"]),
-                      cfg["tot"]["D1"], cfg["tot"]["D2"], cfg["tot"]["D6"],
-                      "D2 below D6" if cfg["tot"]["D2"] < cfg["tot"]["D6"] else "D2 above D6",
+                      cfg["tot"]["D1"], cfg["tot"]["D2"],
+                      ">".join(cfg["order"][:3]),
                       "D1 below D2" if cfg["tot"]["D1"] < cfg["tot"]["D2"] else "D1 above D2"])
     wtsv(RES / "review_counterexamples.tsv",
          ["scenario", "EIG_total_weighted", "ordering_by_EIG", "ordering_by_EIG_per_cost",
-          "D1_total", "D2_total", "D6_total", "D2_vs_D6", "D1_vs_D2"], rows2)
+          "D1_total", "D2_total", "top3_ordering", "D1_vs_D2"], rows2)
 
     # ---- full random draw over all registered ranges ----------------------
     rnd = random_scan(M, base, n_mc, seed + 11)

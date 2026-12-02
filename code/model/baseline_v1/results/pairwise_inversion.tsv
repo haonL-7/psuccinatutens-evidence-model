@@ -1,0 +1,16 @@
+design_a	design_b	baseline_relation	draws_inverted	share_pct	verdict
+D1	D2	>	138	9.2	flips
+D1	D3	>	0	0	never inverts
+D1	D4	>	0	0	never inverts
+D1	D5	>	0	0	never inverts
+D1	D6	>	3	0.2	flips
+D2	D3	>	0	0	never inverts
+D2	D4	>	7	0.4666666667	flips
+D2	D5	>	0	0	never inverts
+D2	D6	>	47	3.133333333	flips
+D3	D4	>	1289	85.93333333	flips
+D3	D5	>	124	8.266666667	flips
+D3	D6	<	56	3.733333333	flips
+D4	D5	>	26	1.733333333	flips
+D4	D6	<	475	31.66666667	flips
+D5	D6	<	0	0	never inverts

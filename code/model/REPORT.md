@@ -117,7 +117,7 @@
 
 ## 7 复现命令
 
-    cd code/model
+    cd D:/DSH/desktop-temp/model2
     export PYTHONIOENCODING=utf-8
     export MPLBACKEND=Agg
     python model.py            # → results/ 全部表格 + Figure_model.png/.pdf

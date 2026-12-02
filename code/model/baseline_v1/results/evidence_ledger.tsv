@@ -1,0 +1,24 @@
+edge_id	information_already_summarised_in_the_prior	evidence_entering_as_likelihood	overlap	double_counting_check	prior_basis_note	study_shared_with_other_edges
+E01	COY	XIA	none	PASS	fibre fermentation to SCFA is a general framework result; COY is not used in any likelihood	XIA also informs E15,E16,E17
+E02	COY	WAN;ZHO	none	PASS	Bacteroidota succinate production and cross-feeding are framework results; COY is not used in any likelihood	ZHO also informs E09,E10
+E03	COY	LAN;WAT	none	PASS	substrate-supply cross-feeding is a framework prediction for this species pair; COY not used in any likelihood	LAN also informs E06,E12,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23;WAT also informs E06
+E04	WAT	GNM	none	PASS	the species description reports the cluster; WAT is NOT a likelihood input on this edge (it enters E03 and E06)	none
+E05	none	none	none	PASS	no ortholog analysis of the porcine isolate exists in the mapped set	none
+E06	none	LAN;WAT	none	PASS	the methylmalonyl-CoA route is textbook; no mapped study is used as prior basis on this edge	LAN also informs E03,E12,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23;WAT also informs E03
+E07	none	none	none	PASS	propionate is a weak acid that acidifies the lumen in general physiology; nothing in the mapped set is used as prior basis	none
+E08	none	none	none	PASS	background acid-suppression literature outside the map (refs 9-11,24)	none
+E09	none	SPI;ZHO	none	PASS	Enterobacteriaceae succinate utilisation is textbook physiology; SPI enters only as likelihood	ZHO also informs E02,E10
+E10	none	ZHO	none	PASS	succinate-SUCNR1 background literature outside the map (refs 1-3)	ZHO also informs E02,E09
+E11	none	AND	none	PASS	propionate is a canonical GPR43/GPR41 agonist (textbook pharmacology); AND enters only as likelihood	AND also informs E12,E15,E17
+E12	none	AND;LAN	none	PASS	direction of GPR43 -> NF-kB signalling is context dependent in the broader literature	AND also informs E11,E15,E17;LAN also informs E03,E06,E13,E14,E15,E16,E18,E19,E20,E21,E22,E23
+E13	none	LAN	none	PASS	propionate is a weaker HDAC inhibitor than butyrate in the wider literature (refs 31,37)	LAN also informs E03,E06,E12,E14,E15,E16,E18,E19,E20,E21,E22,E23
+E14	none	LAN;TON	none	PASS	histone-deacetylase repression of tight-junction genes is a general mechanism outside the map	LAN also informs E03,E06,E12,E13,E15,E16,E18,E19,E20,E21,E22,E23;TON also informs E15,E16,E17
+E15	none	AND;LAN;TON;XIA	none	PASS	NF-kB -> tight-junction upregulation is a general inflammatory-epithelial mechanism outside the map	AND also informs E11,E12,E17;LAN also informs E03,E06,E12,E13,E14,E16,E18,E19,E20,E21,E22,E23;TON also informs E14,E16,E17;XIA also informs E01,E16,E17
+E16	none	HU;LAN;TON;XIA	none	PASS	tight-junction expression maintaining barrier integrity is textbook epithelial physiology	HU also informs E18,E23;LAN also informs E03,E06,E12,E13,E14,E15,E18,E19,E20,E21,E22,E23;TON also informs E14,E15,E17;XIA also informs E01,E15,E17
+E17	none	AND;TON;XIA	none	PASS	propionate barrier effects are reported broadly outside the map	AND also informs E11,E12,E15;TON also informs E14,E15,E16;XIA also informs E01,E15,E16
+E18	none	HAL;HU;LAN	none	PASS	no porcine administration trial exists among the mapped studies	HU also informs E16,E23;LAN also informs E03,E06,E12,E13,E14,E15,E16,E19,E20,E21,E22,E23
+E19	none	LAN	none	PASS	HDAC -> MYC direction is contested in the wider literature	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E20,E21,E22,E23
+E20	none	LAN	none	PASS	MYC control of SLC amino-acid transporters is general tumour-metabolism background	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E19,E21,E22,E23
+E21	none	LAN	none	PASS	arginine -> PI3K/Akt direction is contested in the wider literature	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E19,E20,E22,E23
+E22	none	LAN	none	PASS	FOXO3a repression of adipogenic genes is general adipocyte biology	LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E19,E20,E21,E23
+E23	none	HU;LAN;LI	none	PASS	mammalian metabolite-adiposity literature outside the map reports both directions; the mapped trials enter ONLY as likelihood	HU also informs E16,E18;LAN also informs E03,E06,E12,E13,E14,E15,E16,E18,E19,E20,E21,E22

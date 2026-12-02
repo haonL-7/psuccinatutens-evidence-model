@@ -1,0 +1,16 @@
+design_a	design_b	baseline_relation	one_at_a_time_parameters_that_flip_this_pair	n_such_parameters	flip_thresholds	share_of_random_draws_inverted_pct	verdict
+D1	D2	>	D1_lambda	1	0.5856	9.2	FLIPS
+D1	D3	>	none	0	none	0	INVARIANT over every scanned setting
+D1	D4	>	none	0	none	0	INVARIANT over every scanned setting
+D1	D5	>	none	0	none	0	INVARIANT over every scanned setting
+D1	D6	>	none	0	none	0.2	FLIPS
+D2	D3	>	none	0	none	0	INVARIANT over every scanned setting
+D2	D4	>	none	0	none	0.4666666667	FLIPS
+D2	D5	>	none	0	none	0	INVARIANT over every scanned setting
+D2	D6	>	D2_lambda;claim_weight[C2a]	2	0.05153;0.5187	3.133333333	FLIPS
+D3	D4	>	D3_lambda;D4_lambda;claim_expr_alt[C1];claim_weight[C2a];prior_scale	5	0.2809;0.6683;0.7037;0.727	85.93333333	FLIPS
+D3	D5	>	claim_expr_alt[C1]	1	none	8.266666667	FLIPS
+D3	D6	<	none	0	none	3.733333333	FLIPS
+D4	D5	>	claim_weight[C2a]	1	0.0007486	1.733333333	FLIPS
+D4	D6	<	none	0	none	31.66666667	FLIPS
+D5	D6	<	none	0	none	0	INVARIANT over every scanned setting

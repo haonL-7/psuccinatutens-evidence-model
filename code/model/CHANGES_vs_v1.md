@@ -1,6 +1,6 @@
 # CHANGES_vs_v1
 
-对照对象：上一版模型（model.py 1331 行、edges.tsv、assumptions.tsv、Figure_model.png、MODEL_METHODS.md、DRAFT_TEXT.md）。旧目录只读，未作任何修改。
+对照对象：D:/DSH/desktop-temp/model/（model.py 1331 行、edges.tsv、assumptions.tsv、Figure_model.png、MODEL_METHODS.md、DRAFT_TEXT.md）。旧目录只读，未作任何修改。
 
 分类：**[重建]** 结构改变；**[修正]** 同一结构下的错误修正；**[推翻]** 旧结论不再成立；**[保留]** 旧结论在新版下依然成立。
 
