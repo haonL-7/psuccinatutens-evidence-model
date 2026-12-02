@@ -1,0 +1,15 @@
+The data files under data/ — the search and screening records
+(Supplementary_Data_1) and the sequence-comparison outputs
+(Supplementary_Data_3) — are distributed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, provided you
+give appropriate credit, link to the licence, and indicate whether changes
+were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The model parameters under code/model/*.tsv, the results they generate, and
+the code itself remain under the MIT licence (see LICENSE).
+
+Copyright (c) 2026 Liu Haoan, Feng Wen

@@ -1,0 +1,21 @@
+genome	gene_key	rule	locus_tag	protein_id	gene	product	contig	start	end	strand	aa_len	ec	matching_basis
+YIT12067	scpA	primary	HMPREF9443_RS02025	WP_009144832.1	scpA	methylmalonyl-CoA mutase	NZ_GL830857.1	42746	44941	-	731		gene='scpA'; product='methylmalonyl-CoA mutase'
+YIT12067	scpB	primary	HMPREF9443_RS06035	WP_009145658.1	mmdA	methylmalonyl-CoA decarboxylase subunit alpha	NZ_GL830888.1	68159	69658	+	499		gene='mmdA'; product='methylmalonyl-CoA decarboxylase subunit alpha'
+YIT12067	scpC	primary	HMPREF9443_RS06010	WP_009145653.1		succinate CoA transferase	NZ_GL830888.1	62634	64172	+	512		gene=''; product='succinate CoA transferase'
+YIT12067	pduC	none									0		no CDS matched the annotation rule
+YIT12067	pduD	none									0		no CDS matched the annotation rule
+YIT12067	pduE	none									0		no CDS matched the annotation rule
+JCM30894	scpA	primary	PFJ30894_RS04260	WP_125669126.1	scpA	methylmalonyl-CoA mutase	NZ_AP019004.1	872186	874372	+	728		gene='scpA'; product='methylmalonyl-CoA mutase'
+JCM30894	scpB	primary	PFJ30894_RS01595	WP_125669912.1	mmdA	methylmalonyl-CoA decarboxylase subunit alpha	NZ_AP019004.1	333908	335407	+	499		gene='mmdA'; product='methylmalonyl-CoA decarboxylase subunit alpha'
+JCM30894	scpB	primary	PFJ30894_RS04435	WP_044491883.1	mmdA	methylmalonyl-CoA decarboxylase subunit alpha	NZ_AP019004.1	914403	915902	+	499		gene='mmdA'; product='methylmalonyl-CoA decarboxylase subunit alpha'
+JCM30894	scpB	primary	PFJ30894_RS04455	WP_044491883.1	mmdA	methylmalonyl-CoA decarboxylase subunit alpha	NZ_AP019004.1	918486	919985	+	499		gene='mmdA'; product='methylmalonyl-CoA decarboxylase subunit alpha'
+JCM30894	scpC	primary	PFJ30894_RS03730	WP_046430697.1		succinate CoA transferase	NZ_AP019004.1	753086	754585	+	499		gene=''; product='succinate CoA transferase'
+JCM30894	pduC	none									0		no CDS matched the annotation rule
+JCM30894	pduD	none									0		no CDS matched the annotation rule
+JCM30894	pduE	none									0		no CDS matched the annotation rule
+LT2	scpA	none									0		no CDS matched the annotation rule
+LT2	scpB	none									0		no CDS matched the annotation rule
+LT2	scpC	secondary	STM1357	NP_460323.3	ydiF	putative acetyl-CoA:acetoacetyl-CoA transferase beta subunit	NC_003197.2	1437859	1439412	-	517		gene='ydiF'; product='putative acetyl-CoA:acetoacetyl-CoA transferase beta subunit'
+LT2	pduC	primary	STM2040	NP_460985.1	pduC	propanediol utilization dehydratase%2C large subunit	NC_003197.2	2117955	2119619	+	554		gene='pduC'; product='propanediol utilization dehydratase%2C large subunit'
+LT2	pduD	primary	STM2041	NP_460986.1	pduD	propanediol utilization dehydratase%2C medium subunit	NC_003197.2	2119630	2120304	+	224		gene='pduD'; product='propanediol utilization dehydratase%2C medium subunit'
+LT2	pduE	primary	STM2042	NP_460987.1	pduE	propanediol utilization dehydratase%2C small subunit	NC_003197.2	2120319	2120840	+	173		gene='pduE'; product='propanediol utilization dehydratase%2C small subunit'

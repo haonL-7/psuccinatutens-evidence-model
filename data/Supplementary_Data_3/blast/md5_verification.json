@@ -1,0 +1,56 @@
+{
+ "GCF_000188175.1_ASM18817v1_protein.faa.gz": {
+  "bytes": 412226,
+  "md5_local": "a41082db92d45dec9a4b37828d505f9f",
+  "md5_official": "a41082db92d45dec9a4b37828d505f9f",
+  "match": true
+ },
+ "GCF_000188175.1_ASM18817v1_genomic.fna.gz": {
+  "bytes": 633950,
+  "md5_local": "25c3f87eb5cf044c0616d5d37c82942b",
+  "md5_official": "25c3f87eb5cf044c0616d5d37c82942b",
+  "match": true
+ },
+ "GCF_000188175.1_ASM18817v1_genomic.gff.gz": {
+  "bytes": 197443,
+  "md5_local": "a75edf515aec4bacb289aa2d1e9b8857",
+  "md5_official": "a75edf515aec4bacb289aa2d1e9b8857",
+  "match": true
+ },
+ "GCF_003945365.1_PFJ30894_01_protein.faa.gz": {
+  "bytes": 485837,
+  "md5_local": "bf66e63c2b7329ee7b644c7f8a2e7938",
+  "md5_official": "bf66e63c2b7329ee7b644c7f8a2e7938",
+  "match": true
+ },
+ "GCF_003945365.1_PFJ30894_01_genomic.fna.gz": {
+  "bytes": 724891,
+  "md5_local": "1870fccebde7747dc56d8766288b087a",
+  "md5_official": "1870fccebde7747dc56d8766288b087a",
+  "match": true
+ },
+ "GCF_003945365.1_PFJ30894_01_genomic.gff.gz": {
+  "bytes": 225404,
+  "md5_local": "3422148781eac49d51933d65bd632f61",
+  "md5_official": "3422148781eac49d51933d65bd632f61",
+  "match": true
+ },
+ "GCF_000006945.2_ASM694v2_protein.faa.gz": {
+  "bytes": 952629,
+  "md5_local": "13f653819de253a1ce5e3c4436ce93ca",
+  "md5_official": "13f653819de253a1ce5e3c4436ce93ca",
+  "match": true
+ },
+ "GCF_000006945.2_ASM694v2_genomic.fna.gz": {
+  "bytes": 1471540,
+  "md5_local": "3d4db127af17ce499dfec8cad09d4323",
+  "md5_official": "3d4db127af17ce499dfec8cad09d4323",
+  "match": true
+ },
+ "GCF_000006945.2_ASM694v2_genomic.gff.gz": {
+  "bytes": 549128,
+  "md5_local": "47d486b499263e351595a35a90e90318",
+  "md5_official": "47d486b499263e351595a35a90e90318",
+  "match": true
+ }
+}

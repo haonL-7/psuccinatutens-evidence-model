@@ -1,0 +1,11 @@
+Figure 4 in the manuscript is the mechanism network, not the three-panel image once stored here.
+
+SUPERSEDED_Figure_model_3panel.png / .pdf  = the pre-split 3-panel figure (A network + B EIG + C sensitivity).
+It is retained only for provenance and is NOT the published Figure 4 or Figure 5.
+
+Current sources:
+  ../figure_scripts/Figure4_network.py   -> output/Figure4_network.png   (= manuscript Figure 4)
+  ../figure_scripts/Figure5_priority.py  -> output/Figure5_priority.png  (= manuscript Figure 5)
+
+Both scripts resolve their inputs from the package itself (../model, ../conditional_eig) and
+reproduce the delivered PNG files byte for byte.

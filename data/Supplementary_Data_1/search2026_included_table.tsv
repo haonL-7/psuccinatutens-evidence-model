@@ -1,0 +1,16 @@
+﻿作者年份	DOI	宿主	功能	是否原有	证据类型	发表日期	rec_no	说明
+Watanabe 2012	10.1128/aem.06035-11	人粪便分离株,体外纯培养	F1	是（Table S1.1；正文参考文献 [4]）	functional	2011-11-11	1	种级原始研究:唯一可利用底物为琥珀酸,共培养时琥珀酸消失、丙酸生成(Watanabe 2012,稿件原有[4])
+Ogata 2019	10.1128/mra.01487-18	人粪便分离株(P. faecium),基因组	F1	否（本轮新增）	functional	2019-01-17	25	属级原始数据:全基因组解析琥珀酸利用通路(scpA/sbm 同源)。非 succinatutens
+Shigeno 2019	10.1099/ijsem.0.003407	狨猴粪便分离株(P. wakonense),体外	F1	否（本轮新增）	functional	2019-04-30	33	属级原始数据:新种可利用琥珀酸并产丙酸,与 P. succinatutens 酶活/脂肪酸谱对比。非 succinatutens
+Nagao-Kitamoto 2020	10.1038/s41591-020-0764-0	HMA 小鼠 + 人源菌群	F1	是（Table S1.1；正文参考文献 [42]）	functional	2020-02-17	44	属级因果:IL-22→宿主糖基化→Phascolarctobacterium 增殖→腔内琥珀酸下降→抑制 C. difficile(Nagao-Kitamoto 2020,稿件原有[42])
+Ikeyama 2020	10.1002/mbo3.1111	体外双菌共培养(P. faecium + B. thetaiotaomicron)	F1	否（本轮新增）	functional	2020-08-28	47	属级机制:琥珀酸被完全转化为丙酸,RNA-Seq 显示琥珀酸转运基因上调。非 succinatutens
+Zhang 2021	10.7717/peerj.10946	人(成人)	F3	否（本轮新增）	association	2021-03-01	62	种级关联:肥胖成人中 P. succinatutens 显著富集(与 ASD 组对比)
+Ma 2022	10.1128/spectrum.00837-22	猫	F3	否（本轮新增）	association	2022-04-25	133	种级关联:肥胖猫肠道 P. succinatutens 丰度高(正常猫 >0.05%),肥胖组下降逾 400 倍
+Zha 2023	10.1002/jsfa.12642	断奶仔猪(体内)	F1	否（本轮新增）	association	2023-05-12	191	属级关联+猪宿主:结肠丙酸显著升高且与 Phascolarctobacterium 显著相关;同步报告肠屏障功能改善
+Hu 2024	10.1093/ismejo/wrad037	猪(7 品种)+ 无菌小鼠单菌定植	F2,F3	是（Table S1.1、S1.3；正文参考文献 [23]）	functional	2024-01-01	201	种级因果(异源宿主):三株核心菌(含 P. succinatutens)灌胃显著增强肠上皮屏障功能;并报告附睾脂肪指数(Hu 2024,稿件原有[23])
+Zhang 2024	10.1016/j.anaerobe.2024.102919	猪结肠食糜体外发酵	F1	否（本轮新增）	association	2024-10-09	208	种级关联+猪源:柑橘果胶促进琥珀酸利用菌 P. succinatutens 生长,并伴随乙酸/丙酸产量升高(琥珀酸通量未直接测)
+Anthamatten 2024	10.1186/s40168-024-01897-8	人(粪便培养 + 21459 份粪样)	F1	否（本轮新增）	functional	2024-09-30	238	属级功能定位:Phascolarctobacterium 与 Dialister 是仅有的两个关键琥珀酸消耗者,体外消耗速率不同,构成 succinotype;IBD 与 succinotype 相关
+Liébana-García 2025	10.1038/s41564-025-01989-7	小鼠(饮食诱导肥胖)+ 7569 份人宏基因组	F3	否（仅正文参考文献 [15]，未列入 Table S1.1–S1.3）	functional	2025-05-06	282	属级因果(异源宿主):P. faecium 经 TLR2→M2 极化减轻肥胖、糖耐量异常与体重增长;同属其他种无效。非 succinatutens,稿件仅作参考文献[15],未入 Table S1
+Lan 2025	10.1038/s41522-025-00792-w	商品猪队列(n=129)+ FMT 猪 + 小鼠	F1,F2,F3	是（Table S1.1–S1.3；正文参考文献 [7]）	functional	2025-08-02	288	种级因果链:低背膘猪富集→FMT 验证→小鼠定植减轻增重/脂肪细胞、降低结肠炎症(TLR4)、提升精氨酸(Lan 2025,稿件原有[7])
+de 2025	10.1016/j.nut.2024.112603	人(亲子对,n=146)	F3	否（本轮新增）	association	2024-10-18	303	种级关联:P. succinatutens 参与体重状态的亲子关联(OR 1.14, P=0.013);儿童肥胖
+Haller 2026	10.1002/ueg2.70262	人(肝硬化,n=78+90)+ T84 细胞模型	F2	否（本轮新增）	functional	2026-07-01	329	属级机制:粪便 zonulin 下降与 Phascolarctobacterium 丰度升高相关;T84 屏障模型验证属水平对通透性的影响

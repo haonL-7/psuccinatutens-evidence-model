@@ -1,0 +1,258 @@
+{
+ "generated": "2026-12-01T20:44:17",
+ "proteomes": {
+  "YIT12067": {
+   "proteins": 1983,
+   "residues": 612617,
+   "cds_rows": 2024,
+   "cds_without_protein": 0,
+   "parse_sec": 0.03
+  },
+  "JCM30894": {
+   "proteins": 2288,
+   "residues": 727266,
+   "cds_rows": 2300,
+   "cds_without_protein": 0,
+   "parse_sec": 0.04
+  },
+  "LT2": {
+   "proteins": 4554,
+   "residues": 1427167,
+   "cds_rows": 4555,
+   "cds_without_protein": 0,
+   "parse_sec": 0.07
+  }
+ },
+ "md5": [
+  {
+   "genome": "YIT12067",
+   "file": "GCF_000188175.1_ASM18817v1_protein.faa.gz",
+   "observed_md5": "a41082db92d45dec9a4b37828d505f9f",
+   "published_md5": "a41082db92d45dec9a4b37828d505f9f",
+   "bytes": 412226,
+   "status": "MATCH"
+  },
+  {
+   "genome": "YIT12067",
+   "file": "GCF_000188175.1_ASM18817v1_genomic.gff.gz",
+   "observed_md5": "a75edf515aec4bacb289aa2d1e9b8857",
+   "published_md5": "a75edf515aec4bacb289aa2d1e9b8857",
+   "bytes": 197443,
+   "status": "MATCH"
+  },
+  {
+   "genome": "YIT12067",
+   "file": "GCF_000188175.1_ASM18817v1_genomic.fna.gz",
+   "observed_md5": "25c3f87eb5cf044c0616d5d37c82942b",
+   "published_md5": "25c3f87eb5cf044c0616d5d37c82942b",
+   "bytes": 633950,
+   "status": "MATCH"
+  },
+  {
+   "genome": "JCM30894",
+   "file": "GCF_003945365.1_PFJ30894_01_protein.faa.gz",
+   "observed_md5": "bf66e63c2b7329ee7b644c7f8a2e7938",
+   "published_md5": "bf66e63c2b7329ee7b644c7f8a2e7938",
+   "bytes": 485837,
+   "status": "MATCH"
+  },
+  {
+   "genome": "JCM30894",
+   "file": "GCF_003945365.1_PFJ30894_01_genomic.gff.gz",
+   "observed_md5": "3422148781eac49d51933d65bd632f61",
+   "published_md5": "3422148781eac49d51933d65bd632f61",
+   "bytes": 225404,
+   "status": "MATCH"
+  },
+  {
+   "genome": "JCM30894",
+   "file": "GCF_003945365.1_PFJ30894_01_genomic.fna.gz",
+   "observed_md5": "1870fccebde7747dc56d8766288b087a",
+   "published_md5": "1870fccebde7747dc56d8766288b087a",
+   "bytes": 724891,
+   "status": "MATCH"
+  },
+  {
+   "genome": "LT2",
+   "file": "GCF_000006945.2_ASM694v2_protein.faa.gz",
+   "observed_md5": "13f653819de253a1ce5e3c4436ce93ca",
+   "published_md5": "13f653819de253a1ce5e3c4436ce93ca",
+   "bytes": 952629,
+   "status": "MATCH"
+  },
+  {
+   "genome": "LT2",
+   "file": "GCF_000006945.2_ASM694v2_genomic.gff.gz",
+   "observed_md5": "47d486b499263e351595a35a90e90318",
+   "published_md5": "47d486b499263e351595a35a90e90318",
+   "bytes": 549128,
+   "status": "MATCH"
+  },
+  {
+   "genome": "LT2",
+   "file": "GCF_000006945.2_ASM694v2_genomic.fna.gz",
+   "observed_md5": "3d4db127af17ce499dfec8cad09d4323",
+   "published_md5": "3d4db127af17ce499dfec8cad09d4323",
+   "bytes": 1471540,
+   "status": "MATCH"
+  }
+ ],
+ "pdu_meta": [
+  {
+   "tag": "LT2_pduC_STM2040",
+   "gene": "pduC",
+   "locus_tag": "STM2040",
+   "protein_id": "NP_460985.1",
+   "contig": "NC_003197.2",
+   "start": 2117955,
+   "end": 2119619,
+   "strand": "+",
+   "aa_len": 554,
+   "product": "propanediol utilization dehydratase%2C large subunit"
+  },
+  {
+   "tag": "LT2_pduD_STM2041",
+   "gene": "pduD",
+   "locus_tag": "STM2041",
+   "protein_id": "NP_460986.1",
+   "contig": "NC_003197.2",
+   "start": 2119630,
+   "end": 2120304,
+   "strand": "+",
+   "aa_len": 224,
+   "product": "propanediol utilization dehydratase%2C medium subunit"
+  },
+  {
+   "tag": "LT2_pduE_STM2042",
+   "gene": "pduE",
+   "locus_tag": "STM2042",
+   "protein_id": "NP_460987.1",
+   "contig": "NC_003197.2",
+   "start": 2120319,
+   "end": 2120840,
+   "strand": "+",
+   "aa_len": 173,
+   "product": "propanediol utilization dehydratase%2C small subunit"
+  }
+ ],
+ "scp_meta": [
+  {
+   "tag": "YIT12067_scpA_HMPREF9443_RS02025",
+   "genome": "YIT12067",
+   "gene_key": "scpA",
+   "locus_tag": "HMPREF9443_RS02025",
+   "protein_id": "WP_009144832.1",
+   "aa_len": 731,
+   "product": "methylmalonyl-CoA mutase"
+  },
+  {
+   "tag": "YIT12067_scpB_HMPREF9443_RS06035",
+   "genome": "YIT12067",
+   "gene_key": "scpB",
+   "locus_tag": "HMPREF9443_RS06035",
+   "protein_id": "WP_009145658.1",
+   "aa_len": 499,
+   "product": "methylmalonyl-CoA decarboxylase subunit alpha"
+  },
+  {
+   "tag": "YIT12067_scpC_HMPREF9443_RS06010",
+   "genome": "YIT12067",
+   "gene_key": "scpC",
+   "locus_tag": "HMPREF9443_RS06010",
+   "protein_id": "WP_009145653.1",
+   "aa_len": 512,
+   "product": "succinate CoA transferase"
+  },
+  {
+   "tag": "JCM30894_scpA_PFJ30894_RS04260",
+   "genome": "JCM30894",
+   "gene_key": "scpA",
+   "locus_tag": "PFJ30894_RS04260",
+   "protein_id": "WP_125669126.1",
+   "aa_len": 728,
+   "product": "methylmalonyl-CoA mutase"
+  },
+  {
+   "tag": "JCM30894_scpB_PFJ30894_RS01595",
+   "genome": "JCM30894",
+   "gene_key": "scpB",
+   "locus_tag": "PFJ30894_RS01595",
+   "protein_id": "WP_125669912.1",
+   "aa_len": 499,
+   "product": "methylmalonyl-CoA decarboxylase subunit alpha"
+  },
+  {
+   "tag": "JCM30894_scpB_PFJ30894_RS04435",
+   "genome": "JCM30894",
+   "gene_key": "scpB",
+   "locus_tag": "PFJ30894_RS04435",
+   "protein_id": "WP_044491883.1",
+   "aa_len": 499,
+   "product": "methylmalonyl-CoA decarboxylase subunit alpha"
+  },
+  {
+   "tag": "JCM30894_scpB_PFJ30894_RS04455",
+   "genome": "JCM30894",
+   "gene_key": "scpB",
+   "locus_tag": "PFJ30894_RS04455",
+   "protein_id": "WP_044491883.1",
+   "aa_len": 499,
+   "product": "methylmalonyl-CoA decarboxylase subunit alpha"
+  },
+  {
+   "tag": "JCM30894_scpC_PFJ30894_RS03730",
+   "genome": "JCM30894",
+   "gene_key": "scpC",
+   "locus_tag": "PFJ30894_RS03730",
+   "protein_id": "WP_046430697.1",
+   "aa_len": 499,
+   "product": "succinate CoA transferase"
+  }
+ ],
+ "pdu_reference_crosscheck": [
+  {
+   "reference_header": "PduC_propanediol_dehydratase_large_subunit|NP_460985.1",
+   "reference_len": 554,
+   "matched_protein": "NP_460985.1",
+   "identical": true
+  },
+  {
+   "reference_header": "PduD_propanediol_dehydratase_medium_subunit|NP_460986.1",
+   "reference_len": 224,
+   "matched_protein": "NP_460986.1",
+   "identical": true
+  },
+  {
+   "reference_header": "PduE_propanediol_dehydratase_small_subunit|NP_460987.1",
+   "reference_len": 173,
+   "matched_protein": "NP_460987.1",
+   "identical": true
+  }
+ ],
+ "localisation_counts": {
+  "YIT12067": {
+   "scpA": 1,
+   "scpB": 1,
+   "scpC": 1,
+   "pduC": 0,
+   "pduD": 0,
+   "pduE": 0
+  },
+  "JCM30894": {
+   "scpA": 1,
+   "scpB": 3,
+   "scpC": 1,
+   "pduC": 0,
+   "pduD": 0,
+   "pduE": 0
+  },
+  "LT2": {
+   "scpA": 0,
+   "scpB": 0,
+   "scpC": 1,
+   "pduC": 1,
+   "pduD": 1,
+   "pduE": 1
+  }
+ }
+}
