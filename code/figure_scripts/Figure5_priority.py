@@ -36,7 +36,7 @@ d3d4 = next((r for r in stab if {r["design_a"], r["design_b"]} == {"D3", "D4"}),
 d3d4_share = float(d3d4["share_of_random_draws_inverted_pct"]) if d3d4 else 0.0
 fig = plt.figure(figsize=(6.27, 5.6))
 gs = fig.add_gridspec(3, 1, height_ratios=[1.15, 0.95, 1.0], hspace=0.62, left=0.30, right=0.97, top=0.95, bottom=0.09)
-COLS = {"C1":"#c0621f","C2a":"#1f6fb4","C2b":"#2e8b57","C3":"#7b3fa0"}
+COLS = {"C1":"#1f4e79","C2a":"#3d85c6","C2b":"#8ab6dd","C3":"#c6dff0"}
 CL = {"C1":"C1 succinate / pathogen","C2a":"C2a administration","C2b":"C2b mediation","C3":"C3 lipid"}
 axA = fig.add_subplot(gs[0])
 y = np.arange(len(order)); left = np.zeros(len(order))
@@ -59,7 +59,7 @@ bars = [("D1 alone", cond["weighted_total:I(C;Y_first)"]),
         ("D2 alone", cond["weighted_total:I(C;Y_second)"]),
         ("D2 given D1", cond["weighted_total:I(C;Y_second|Y_first)"])]
 x = np.arange(len(bars))
-cols = ["#1f6fb4", "#9dc3e6", "#2e8b57", "#a9d3b8"]
+cols = ["#4a4a4a", "#b0b0b0", "#4a4a4a", "#b0b0b0"]
 axB.bar(x, [v for _, v in bars], width=0.55, color=cols, edgecolor="none")
 for i, (lbl, v) in enumerate(bars):
     axB.text(i, v * 1.03, "{:.4f}".format(v), ha="center", fontsize=7.0)

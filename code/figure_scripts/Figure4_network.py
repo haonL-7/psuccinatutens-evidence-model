@@ -26,7 +26,7 @@ LAB = {"BARPIG": "barrier\n(porcine host)", "SCPP": "scp genes\n(porcine)",
        "PATHS": "pathogen\nload", "PATHG": "pathogen\ngrowth", "INFL": "host\ninflammation",
        "PH": "luminal pH", "TJ": "tight\njunction", "LIP": "lipid",
        "MYCax": "MYC-Arg-FOXO3a axis\n(E20-E22)"}
-COL = {"admin": "#1f6fb4", "media": "#2e8b57", "acid": "#c0621f", "lipid": "#7b3fa0", "shared": "#8a8a8a"}
+COL = {"admin": "#0072B2", "media": "#009E73", "acid": "#E69F00", "lipid": "#CC79A7", "shared": "#999999"}
 def group(e):
     if e == "E18": return "admin"
     if e in {"E11","E12","E13","E14","E15","E16","E17"}: return "media"
@@ -46,8 +46,9 @@ for eid, r in edges.items():
     dx, dy = b[0] - a[0], b[1] - a[1]
     L = max((dx*dx + dy*dy) ** 0.5, 1e-9)
     ox, oy = -dy / L, dx / L
-    if eid == 'E23':
-        mx, my = 15.6, 0.66
+    OVR = {'E23': (15.6, 0.66), 'E07': (13.28, 4.92), 'E08': (15.35, 5.12), 'E11': (14.28, 3.92)}
+    if eid in OVR:
+        mx, my = OVR[eid]
     else:
         mx = (a[0] + b[0]) / 2 + 0.30 * ox
         my = (a[1] + b[1]) / 2 + 0.30 * oy
@@ -57,7 +58,7 @@ for eid, r in edges.items():
         bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.92))
 for n, (x, y) in POS.items():
     ax.text(x, y, LAB.get(n, n), fontsize=7.5, ha="center", va="center", zorder=4, linespacing=1.1,
-        bbox=dict(boxstyle="round,pad=0.30", fc="white", ec="#333333", lw=0.7))
+        bbox=dict(boxstyle="round,pad=0.30", fc="white", ec="#7a7a7a", lw=0.7))
 h = [plt.Line2D([], [], color=COL["admin"], lw=1.8, label="strain administration effect (E18)"),
      plt.Line2D([], [], color=COL["media"], lw=1.8, label="propionate mediation branch"),
      plt.Line2D([], [], color=COL["acid"],  lw=1.8, label="acid / pathogen arm"),
