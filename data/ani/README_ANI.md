@@ -69,3 +69,15 @@ An earlier check with minimap2 2.30 (preset asm5) returned four mappings for *P.
 ## What these files support
 
 The ANI values support assignment of the porcine-derived isolate to *P. succinatutens*. They do not by themselves exclude contamination or a chimeric assembly; no assembly-integrity claim is made from them.
+
+## Genome coverage: withdrawn
+
+An earlier draft of this file reported 94.9% of type-strain bases aligned to the porcine chromosome and 84.5% of the porcine genome covered, and a later re-run reported 94.01% (1,986,566 of 2,113,054) and 89.75% (2,125,536 of 2,368,275).
+
+**All four values are withdrawn, for two separate reasons.**
+
+*Type-strain side:* the re-run script divides by the summed length of the sequences that appear in the PAF, not by the assembly length. 2,113,054 is that summed PAF length, while the type-strain assembly reported above is 2,121,954 bp, so 94.01% does not describe assembly-wide coverage. Recomputing over the stated assembly length gives 93.62%, but that is arithmetic on the same aligned-span total rather than a reproduced measurement.
+
+*Porcine side:* the denominator here (2,368,275) does match the porcine assembly, so the value is not defective for the same reason. It is withdrawn because it is the size of the union of aligned intervals from the same run, which counts alignment spans rather than aligned bases, and because no rule over that output reproduces the 84.5% previously reported. The two sides are therefore not withdrawn on one shared ground, and neither is replaced by a substitute figure.
+
+The manuscript reports average nucleotide identity and alignment fraction only, and states that coverage was estimated but draws no coverage conclusion from it. The withdrawal record, with the per-task raw outputs, is in `../reproduction_2026-12-08/`.

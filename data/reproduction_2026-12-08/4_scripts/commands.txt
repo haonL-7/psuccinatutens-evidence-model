@@ -1,0 +1,10 @@
+# The four scripts were NOT found anywhere on disk (/mnt/work, /mnt/cos, D:\DSH not mounted).
+# Reconstructed from Supplementary_Methods_BLAST.md's described behaviour, then validated
+# by re-running and diffing against outputs already produced in this bundle.
+
+bash  run_blast.sh t3/PS_scp_orfs.faa t3/YIT_proteome.faa out/test_rb.tsv blastp 1e-5
+python3 rbh.py out/test_rb.tsv t3/blastp_YIT_vs_PS6frame.tsv
+python3 assemble.py stats data/PS.Chromosome.fasta data/GCF_000188175.1_ASM18817v1_genomic.fna
+python3 assemble.py slice data/PS.Chromosome.fasta Chromosome1 1930965 1934950 - out/test_slice.fa
+python3 verify_md5.py --emit data/PS.Chromosome.fasta data/GCF_000188175.1_ASM18817v1_genomic.fna
+python3 verify_md5.py out/manifest_test.tsv

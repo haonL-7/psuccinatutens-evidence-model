@@ -1,0 +1,10 @@
+[M::mm_idx_gen::0.077*0.94] collected minimizers
+[M::mm_idx_gen::0.089*1.17] sorted minimizers
+[M::main::0.090*1.17] loaded/built the index for 1 target sequence(s)
+[M::mm_mapopt_update::0.095*1.16] mid_occ = 50
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 1
+[M::mm_idx_stat::0.098*1.15] distinct minimizers: 228604 (98.59% are singletons); average occurrences: 1.035; average spacing: 10.007; total length: 2368275
+[M::worker_pipeline::0.218*1.79] mapped 96 sequences
+[M::main] Version: 2.30-r1287
+[M::main] CMD: ./bin/mm2/bin/minimap2 -x asm5 data/PS.Chromosome.fasta data/GCF_000188175.1_ASM18817v1_genomic.fna
+[M::main] Real time: 0.223 sec; CPU: 0.396 sec; Peak RSS: 0.023 GB

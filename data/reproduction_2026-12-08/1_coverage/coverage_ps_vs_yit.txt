@@ -1,0 +1,10 @@
+file	out/ps_vs_yit.paf
+paf_records	174
+query_sequences	90
+query_sequence_total_bp	2113054
+query_covered_bp	1986566
+query_coverage_pct_of_sequences_present	94.01
+target_sequences	1
+target_sequence_total_bp	2368275
+target_covered_bp	2125536
+target_coverage_pct_of_sequences_present	89.75

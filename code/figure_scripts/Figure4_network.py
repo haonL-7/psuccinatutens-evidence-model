@@ -53,9 +53,9 @@ for eid, r in edges.items():
         mx = (a[0] + b[0]) / 2 + 0.30 * ox
         my = (a[1] + b[1]) / 2 + 0.30 * oy
     if eid in {'E01','E02','E03','E04','E05','E06'}:
-        continue
-    ax.text(mx, my, eid, fontsize=7.5, ha="center", va="center", color=COL[g], zorder=3,
-        bbox=dict(boxstyle="round,pad=0.08", fc="white", ec="none", alpha=0.92))
+        mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - 0.34
+    ax.text(mx, my, eid, fontsize=6.6, ha="center", va="center", color=COL[g], zorder=3,
+        bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.92))
 for n, (x, y) in POS.items():
     ax.text(x, y, LAB.get(n, n), fontsize=7.5, ha="center", va="center", zorder=4, linespacing=1.1,
         bbox=dict(boxstyle="round,pad=0.30", fc="white", ec="#7a7a7a", lw=0.7))

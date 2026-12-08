@@ -16,7 +16,7 @@ for s in ('left', 'bottom'): ax.spines[s].set_linewidth(0.7); ax.spines[s].set_c
 Y = {'L4': 3.5, 'L3': 2.5, 'L2': 1.5, 'L1': 0.5}
 levels = [('L4', 'Level 4 \u00b7 established', ['pig mono-colonization']),
           ('L3', 'Level 3 \u00b7 strong inference', ['mouse causal validation']),
-          ('L2', 'Level 2 \u00b7 moderate inference', ['pig propionate effect']),
+          ('L2', 'Level 2 \u00b7 moderate inference', ['metabolite-level evidence', '(including supporting studies)']),
           ('L1', 'Level 1 \u00b7 weak inference', ['association, in vitro, or', 'heterologous species'])]
 for key, head, sub in levels:
     y = Y[key]
@@ -32,7 +32,7 @@ ax.text(1.5, 3.5, 'no Level 4 study in the selected map', ha='center', va='cente
 
 cols = [(0.5, 'Succinate scavenging\n/ pathogen inhibition'),
         (1.5, 'Intestinal barrier\nmaintenance'),
-        (2.5, 'Lipid deposition\nreduction')]
+        (2.5, 'Lipid deposition')]
 for x, lab in cols:
     ax.text(x, -0.13, lab, ha='center', va='top', fontsize=7.6, color=INK, linespacing=1.35)
 
@@ -41,21 +41,22 @@ cells = {(0.5, 0.5): 2, (0.5, 2.5): 1,
          (2.5, 0.5): 1, (2.5, 2.5): 2}
 porcine = {(1.5, 1.5), (2.5, 0.5)}
 for (x, y), n in cells.items():
-    filled = (x, y) in porcine
-    ax.scatter([x], [y], s=700, zorder=3,
-               facecolors=(ACC if filled else 'white'),
-               edgecolors=(ACC if filled else LINE), linewidths=0.8)
+    ax.scatter([x], [y], s=700, zorder=3, facecolors='white',
+               edgecolors=LINE, linewidths=0.8)
     ax.text(x, y, 'n = %d' % n, ha='center', va='center', fontsize=7.0,
-            color=('white' if filled else INK), zorder=4)
+            color=INK, zorder=4)
+    if (x, y) in porcine:
+        ax.scatter([x + 0.27], [y + 0.27], s=110, marker='D', zorder=5,
+                   facecolors=ACC, edgecolors=ACC)
 
-handles = [Line2D([], [], marker='o', linestyle='none', markersize=8,
+handles = [Line2D([], [], marker='D', linestyle='none', markersize=7,
                   markerfacecolor=ACC, markeredgecolor=ACC, markeredgewidth=0.8,
-                  label='highest porcine evidence tier for that function'),
+                  label='porcine-specific highest tier'),
            Line2D([], [], marker='o', linestyle='none', markersize=8,
                   markerfacecolor='white', markeredgecolor=LINE, markeredgewidth=0.8,
-                  label='studies at that tier')]
-fig.legend(handles=handles, loc='lower center', bbox_to_anchor=(0.56, 0.015),
-           ncol=2, frameon=False, fontsize=7.2, handletextpad=0.5, columnspacing=1.8)
+                  label='studies whose highest tier is that row')]
+fig.legend(handles=handles, loc='lower center', bbox_to_anchor=(0.55, 0.012),
+           ncol=2, frameon=False, fontsize=7.0, handletextpad=0.45, columnspacing=1.4)
 
 fig.savefig('Figure3_map.png', dpi=400, facecolor='white')
 print('ok', Image.open('Figure3_map.png').size)

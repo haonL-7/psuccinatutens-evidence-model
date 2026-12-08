@@ -1,0 +1,16 @@
+# BLAST+ 2.17.0
+# three PS ORFs recovered from the chromosome using recorded coords + strand
+#   scpA 354,178-356,373  +   731 aa
+#   scpB 1,929,465-1,930,964 - 499 aa
+#   scpC 1,934,951-1,936,489 - 512 aa
+# PS six-frame ORFs and YIT proteome built as BLAST DBs, then blastp both directions
+makeblastdb -in t3/PS_sixframe.faa   -dbtype prot -out t3/PS6db
+makeblastdb -in t3/YIT_proteome.faa  -dbtype prot -out t3/YITdb
+
+blastp -query t3/PS_scp_orfs.faa -db t3/YITdb -evalue 1e-5 \
+  -outfmt "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen" \
+  -out t3/blastp_PS_orfs_vs_YIT.tsv
+
+blastp -query t3/YIT_proteome.faa -db t3/PS6db -evalue 1e-5 \
+  -outfmt "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen slen" \
+  -out t3/blastp_YIT_vs_PS6frame.tsv

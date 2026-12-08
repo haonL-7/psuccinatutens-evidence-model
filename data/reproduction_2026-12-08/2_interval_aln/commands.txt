@@ -1,0 +1,10 @@
+# parasail 1.3.4 (pip), global Needleman-Wunsch, nuc44, gap_open=10 gap_extend=1
+# Intervals are sliced directly from the two genome FASTAs (no dependency on old FASTA files):
+#   PS  Chromosome1:1,930,965-1,934,950  (3,986 bp, taken as reverse complement)
+#   YIT NZ_GL830888.1:64,173-68,158      (3,986 bp, forward)
+python3 scripts/aln_nw.py data/PS.Chromosome.fasta data/GCF_000188175.1_ASM18817v1_genomic.fna out/aln
+
+# internally the script calls, for each orientation:
+#   parasail.nw_stats_striped_16(a, b, 10, 1, parasail.nuc44)
+#   parasail.nw_trace_striped_16(a, b, 10, 1, parasail.nuc44).get_traceback()
+# orientations: A = PS revcomp vs YIT fwd (used); B = both forward; C = YIT revcomp vs PS fwd
