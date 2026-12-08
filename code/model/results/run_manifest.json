@@ -3,13 +3,13 @@
   "n_draw_mixture": 1500,
   "n_mc": 1500,
   "inputs": {
-    "edges": "sha256:a95704334fb6581c5f8589dc3641b618da6213e08656f2bb07ad97bba6a81091",
+    "edges": "sha256:bd2af9f7d03d227255107fef6d6b240688d0310adecb9b14f50fb80d56d0e6f4",
     "assumptions": "sha256:b654a43dee9d63ea1fc6d3f5f974ed839e00dcdddd5f8ce8918342cd72bf314a"
   },
   "n_edges": 23,
   "n_observations": 37,
   "n_designs": 5,
-  "results_hash": "sha256:5a4c24808b28b9308c7300dabb647cbd79edc8c65560a21a3e9dd632d8539195",
+  "results_hash": "sha256:e8f2dee4a6463a2d835c30e98505073bdee5a565b83466029b0bd3bde4a02c0d",
   "q_transfer": 0.28,
   "claim_posteriors": {
     "C1": 0.0723352443902735,

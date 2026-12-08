@@ -1,6 +1,6 @@
 SELF-CHECK  (22/22 PASS)
 
-PASS   edges.tsv rows                                             23                           tol =23            sha256 a95704334fb6581c
+PASS   edges.tsv rows                                             23                           tol =23            sha256 bd2af9f7d03d2272
 PASS   assumptions.tsv rows                                       158                          tol >0             sha256 b654a43dee9d63ea
 PASS   q_transfer read from assumptions.tsv                       0.28                         tol in [0.18,0.38]   no model constant holds this value
 PASS   prior values read from edges.tsv                           0.8                          tol matches file   edge E01
