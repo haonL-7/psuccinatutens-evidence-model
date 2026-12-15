@@ -34,7 +34,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpC_PFJ30894_RS04410__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpC_PFJ30894_RS04410__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.6
   },
   {
@@ -70,7 +70,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpAalt_PFJ30894_RS04255__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpAalt_PFJ30894_RS04255__vs__YIT12067__k4_top50.tsv",
    "seconds": 1.1
   },
   {
@@ -106,7 +106,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpB_PFJ30894_RS04455__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpB_PFJ30894_RS04455__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.7
   },
   {
@@ -142,7 +142,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_scpCalt_HMPREF9443_RS06120__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_scpCalt_HMPREF9443_RS06120__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.5
   },
   {
@@ -178,7 +178,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_scpAalt_HMPREF9443_RS06015__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_scpAalt_HMPREF9443_RS06015__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.9
   },
   {
@@ -214,7 +214,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_pduL_HMPREF9443_RS00975__vs__LT2__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_pduL_HMPREF9443_RS00975__vs__LT2__k4_top50.tsv",
    "seconds": 0.3
   },
   {
@@ -250,7 +250,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduL_STM2047__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduL_STM2047__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.3
   },
   {
@@ -286,7 +286,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduL_STM2047_vsJCM__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduL_STM2047_vsJCM__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.3
   }
  ],

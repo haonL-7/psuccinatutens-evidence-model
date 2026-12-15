@@ -1,6 +1,6 @@
 {
-  "title": "Bayesian Evidence Synthesis and Experiment Prioritization for Phascolarctobacterium succinatutens as a Porcine Probiotic Candidate: evidence-value model and sequence comparisons",
-  "description": "Code and data for a tiered evidence map and an information-value model. The model turns a 23-edge mechanism network and a 152-row assumption register into two quantities: the support of each conjunctive functional proposition, and the expected information gain of candidate porcine experiments. Two scripts reproduce the reported results and two generate the figures; each self-checks and prints the number of passing checks. A pre-update version of the model is included as a baseline. All probabilities are model outputs under the stated priors and network assumptions, not calibrated estimates of biological efficacy.",
+  "title": "Comparative genomics and evidence assessment of Phascolarctobacterium succinatutens as a porcine probiotic candidate: evidence-value model and sequence comparisons",
+  "description": "Code and data for a comparative-genomics analysis, a tiered evidence map and an information-value model. The model turns a 23-edge mechanism network and a 158-row assumption register into the support of each conjunctive functional proposition and the expected information gain of candidate porcine experiments. Inputs, parameters, raw fastANI output, interval alignments and a 2026-12-08 re-run with commands and raw outputs are included; every script self-checks. All probabilities are model outputs under the stated priors and network assumptions, not calibrated estimates of biological efficacy. The genome-coverage figures reported in an earlier draft could not be reproduced and are withdrawn.",
   "creators": [
     {
       "name": "Liu, Haoan",
@@ -18,12 +18,20 @@
   "license": "MIT",
   "keywords": [
     "Phascolarctobacterium succinatutens",
-    "evidence assessment",
-    "porcine gut microbiome",
-    "expected information gain",
+    "comparative genomics",
+    "average nucleotide identity",
     "succinate metabolism",
-    "probiotic candidate"
+    "propionate",
+    "porcine gut microbiota",
+    "probiotic candidates",
+    "expected information gain"
   ],
-  "related_identifiers": [],
+  "related_identifiers": [
+    {
+      "relation": "isVersionOf",
+      "identifier": "10.5281/zenodo.24738929",
+      "resource_type": "software"
+    }
+  ],
   "language": "eng"
 }

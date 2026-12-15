@@ -2,7 +2,9 @@ import gzip
 from Bio import SeqIO
 from Bio.Seq import Seq
 from Bio.Align import PairwiseAligner, substitution_matrices
-T = r'D:\DSH\desktop-temp'
+import os
+# Data root: set SW_DATA to the directory that holds tables2/ and fsdb_figshare/.
+T = os.environ.get("SW_DATA", ".")
 COMP = str.maketrans("ACGTNacgtn", "TGCANtgcan")
 def load_faa(path, accs):
     out = {}

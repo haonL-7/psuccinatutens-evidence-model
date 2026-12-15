@@ -1,19 +1,31 @@
 # Evidence-value model for *Phascolarctobacterium succinatutens*
 
-Code and data supporting the manuscript **"Tiered Evidence Mapping of
-*Phascolarctobacterium succinatutens* Reveals Translational Bottlenecks in
-Porcine Probiotics"**.
+Code and data supporting the manuscript **"Comparative genomics and evidence
+assessment of *Phascolarctobacterium succinatutens* as a porcine probiotic
+candidate"** (BMC Microbiology).
 
-This repository is the citable record of the computation, not of the article.
-The manuscript and its supplementary tables are submitted separately.
+## In brief
+
+- **Model.** A 23-edge mechanism network with a 158-row assumption register gives the support
+  of four conjunctive functional claims and the expected information gain of five candidate
+  porcine experiments. 22 self-checks in `model.py`, 148 in `conditional_eig.py`.
+- **Sequence.** The porcine-derived isolate versus the type strain: average nucleotide
+  identity 98.94% in both directions, alignment fractions 78.7% and 94.4%; an scpB–scpC
+  block of 7,025 bp whose 3,986-bp interval is 99.95% identical.
+- **Run.** From the repository root: `cd code/model && python model.py`, then
+  `cd ../conditional_eig && python conditional_eig.py`. Needs numpy and matplotlib.
+- **Cite.** Concept DOI 10.5281/zenodo.24738929; this version v3.5.1.
+
+This repository is the citable record of the computation. The manuscript and its
+supplementary tables are submitted separately.
 
 The model turns a 23-edge mechanism network plus a register of declared
 assumptions into two quantities: the support of each conjunctive functional
-proposition, and the expected information gain of six candidate porcine
-experiments. Every number in it is a model probability under the stated
-priors, network structure and independent-edge assumption. It is **not** a
-calibrated probability of efficacy, and the ranking is **not** robust: the
-nominal order recurs in 9.1% of parameter draws.
+proposition, and the expected information gain of five candidate porcine
+experiments. Every number is a model probability under the stated priors, network structure and
+independent-edge assumption, so it describes the model rather than a calibrated
+probability of efficacy. The ranking is unstable: the nominal order recurs in 9.1%
+of parameter draws.
 
 ## Contents
 
@@ -21,19 +33,30 @@ nominal order recurs in 9.1% of parameter draws.
 code/model/            the evidence-value model
   model.py               reads the two TSV inputs, writes results/ and prints 22 self-checks
   edges.tsv              23 edges: relation, scope, studies, prior and range
-  assumptions.tsv        152-row assumption register (detection performance, costs, weights)
+  assumptions.tsv        158-row assumption register (detection performance, costs, weights)
   roundtrip_check.py     proves assumptions.tsv is an input: edits one field, re-runs, restores
   MODEL_METHODS.md       method description
 code/conditional_eig/  conditional information gain between the two leading designs
   conditional_eig.py     imports ../model/model.py read-only; writes results/ and 148 self-checks
   assumptions_addendum.tsv
   MODEL_METHODS_ADDENDUM.md
-code/figure_scripts/   the two manuscript figures built from the results above
-  Figure4_network.py      mechanism network  (manuscript Figure 4)
-  Figure5_priority.py     experiment priority (manuscript Figure 5)
+code/figure_scripts/   the six figure scripts
+  Figure1_genus.py, Figure2_pathway.py, Figure3_map.py,
+  Figure4_network.py, Figure5_priority.py, FigureS1_composition.py
 data/Supplementary_Data_1/   search log, screening decisions, 13-study ledger
 data/Supplementary_Data_3/   BLAST+ 2.17.0 and Smith-Waterman outputs behind Table S2
+data/ani/                    fastANI 1.34 output, both directions, with README_ANI.md
+data/scpBC_interval/         the 3,986-bp interval: sequences, alignment, record
+data/reproduction_2026-12-08/  re-run of four analyses: commands, versions, raw outputs
 ```
+
+Version history: `CHANGELOG.md`.
+
+## Language of the records
+
+Several files under `data/` and `code/` are written in Chinese. They are the working
+records made at the time of the analysis and are kept verbatim; they carry the scan
+dates, screening decisions and interval coordinates that the English files cite.
 
 ## Requirements
 
@@ -59,7 +82,7 @@ cd ../figure_scripts && python Figure4_network.py && python Figure5_priority.py
 Expected final lines:
 
 ```
-done: 22 checks pass; ranking D1>D2>D6>D3>D4>D5
+done: 22 checks pass; ranking D1>D2>D3>D4>D5
 checks 148, failed 0
 ```
 
@@ -73,7 +96,7 @@ cd code/model && python roundtrip_check.py   # prints "round trip verified"
 
 ## How to tell the run is correct
 
-The scripts self-check rather than assert. `model.py` writes
+Both scripts check their own outputs and write the result to a file. `model.py` writes
 `results/selfcheck.tsv` and `results/selfcheck.txt`; every one of the 22 rows
 must read PASS. The checks cover normalisation, the martingale identity for the
 posterior mean of each claim, equality of the entropy difference with the
@@ -84,18 +107,22 @@ Reference hashes of the delivered outputs (SHA-256, first 32 hex digits):
 
 | file | sha256 |
 |---|---|
-| `results/claim_support.tsv` | `38e522d403c5ced15cfb3461c8692a14` |
-| `conditional_eig/results/conditional_eig.tsv` | `8d1dde0f990f9961823a16ebd914b55c` |
-| `figure_scripts/output/Figure4_network.png` | `58a387cd10045bb02038dc5f7247c252` |
-| `figure_scripts/output/Figure5_priority.png` | `ed58d64ad1f56b453204da3b1121c5b0` |
+| `code/model/results/claim_support.tsv` | `80d425d26e2d54deb982dc2db192f140` |
+| `code/conditional_eig/results/conditional_eig.tsv` | `d7da52ec4979525b229e0a5055f75392` |
+| `figures/Figure4_network.png` | `871d0d4711cbe33b90c9fd412790bd37` |
+| `figures/Figure5.png` | `fc5ae94c6d0acd2f5d7176ec8a204b47` |
 
-A run that matches these four hashes reproduces the version that was reviewed.
+The two TSV files are text and byte-stable: matching those two hashes reproduces the
+reported numbers. The two PNG files are the archived copies; their bytes depend on the
+matplotlib build, so a re-run is better compared visually than by hash.
 
 ## What is deliberately not included
 
-The three RefSeq assemblies used in the sequence comparisons
-(GCF_000188175.1, GCF_003945365.1, GCF_000006945.2) are public data and are
-not redistributed here. `data/Supplementary_Data_3/blast/md5_verification.txt`
+The genome assemblies used in the sequence comparisons are public data and are
+not redistributed here: the porcine-isolate chromosome (Figshare
+10.6084/m9.figshare.24486163), the type strain (GCF_000188175.1) and the two
+control assemblies, *Prevotella copri* and *Oscillibacter valericigenes*, from
+the same Figshare release. `data/Supplementary_Data_3/blast/md5_verification.txt`
 records the official checksums used at the time of the searches.
 
 The `superseded/` directory that `model.py` can produce holds the pre-split
@@ -119,12 +146,13 @@ code: MIT.
 
 Archived at Zenodo: **[10.5281/zenodo.24738929](https://doi.org/10.5281/zenodo.24738929)**
 is the concept DOI and always resolves to the newest version; the version DOI of
-this release (v2.0.0) is **10.5281/zenodo.24746298**.
+this release (v3.5.0) is **10.5281/zenodo.24973010**.
 
 ```
-Liu H, Feng W. Tiered Evidence Mapping of Phascolarctobacterium succinatutens
-Reveals Translational Bottlenecks in Porcine Probiotics - evidence-value model
-and sequence comparisons. Zenodo. https://doi.org/10.5281/zenodo.24738929
+Liu H, Feng W. Comparative genomics and evidence assessment of
+Phascolarctobacterium succinatutens as a porcine probiotic candidate:
+evidence-value model and sequence comparisons. Zenodo.
+https://doi.org/10.5281/zenodo.24738929
 ```
 
 `CITATION.cff` carries the concept DOI.

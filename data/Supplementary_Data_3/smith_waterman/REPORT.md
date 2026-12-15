@@ -3,7 +3,7 @@
 Date: 2026-12-01 · output directory `sw_out/`
 Method: self-built k-mer prefilter + `Bio.Align.PairwiseAligner` refinement (see
 `Supplementary_Methods_Alignment.md`). **Not BLAST.** The project directory
-(`C:\Users\Administrator\Desktop\项目一\`) was only read, never written.
+(the project working copy) was only read, never written.
 
 ---
 

@@ -1,4 +1,4 @@
-# The four scripts were NOT found anywhere on disk (/mnt/work, /mnt/cos, D:\DSH not mounted).
+# The four scripts were NOT found anywhere on disk (/mnt/work, /mnt/cos, local working copy not mounted).
 # Reconstructed from Supplementary_Methods_BLAST.md's described behaviour, then validated
 # by re-running and diffing against outputs already produced in this bundle.
 

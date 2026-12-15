@@ -19,7 +19,6 @@ Supplementary Data 2 — Evidence-value model
     results/conditional_eig.tsv 93 行长表：每主张的 I(D1) / I(D2) / I(D2|D1) / I(D1|D2) / 重叠
     results/conditional_eig_selfcheck.txt  148 项自检 + 20 万次生成式抽样复核
     MODEL_METHODS_ADDENDUM.md   定义、依赖建模（含两种错误做法）、局限
-    FIGURE4_UPDATE.md           关于旧合图面板 B 的历史建议（已随拆图失效）
 
 复现：
   cd model && python model.py          # 只读两份 TSV，重写 results/ 与图

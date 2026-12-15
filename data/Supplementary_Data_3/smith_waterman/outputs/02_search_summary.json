@@ -63,7 +63,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_scpA_HMPREF9443_RS02025__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_scpA_HMPREF9443_RS02025__vs__JCM30894__k4_top50.tsv",
    "seconds": 1.2
   },
   {
@@ -99,7 +99,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_scpB_HMPREF9443_RS06035__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_scpB_HMPREF9443_RS06035__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.9
   },
   {
@@ -135,7 +135,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/YIT12067_scpC_HMPREF9443_RS06010__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/YIT12067_scpC_HMPREF9443_RS06010__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.8
   },
   {
@@ -171,7 +171,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpA_PFJ30894_RS04260__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpA_PFJ30894_RS04260__vs__YIT12067__k4_top50.tsv",
    "seconds": 1.0
   },
   {
@@ -207,7 +207,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpB_PFJ30894_RS04435__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpB_PFJ30894_RS04435__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.7
   },
   {
@@ -243,7 +243,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpB_PFJ30894_RS01595__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpB_PFJ30894_RS01595__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.7
   },
   {
@@ -279,7 +279,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/JCM30894_scpC_PFJ30894_RS03730__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/JCM30894_scpC_PFJ30894_RS03730__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.6
   },
   {
@@ -315,10 +315,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduC_STM2040__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduC_STM2040__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.8,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduC_STM2040__vs__YIT12067__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduC_STM2040__vs__YIT12067__no_prefilter.tsv",
     "n_scored": 1983,
     "n_passing": 0,
     "best": {
@@ -373,10 +373,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduC_STM2040__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduC_STM2040__vs__JCM30894__k4_top50.tsv",
    "seconds": 1.0,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduC_STM2040__vs__JCM30894__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduC_STM2040__vs__JCM30894__no_prefilter.tsv",
     "n_scored": 2288,
     "n_passing": 0,
     "best": {
@@ -431,7 +431,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduC_STM2040__vs__LT2__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduC_STM2040__vs__LT2__k4_top50.tsv",
    "seconds": 1.0
   },
   {
@@ -467,10 +467,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduD_STM2041__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduD_STM2041__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.3,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduD_STM2041__vs__YIT12067__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduD_STM2041__vs__YIT12067__no_prefilter.tsv",
     "n_scored": 1983,
     "n_passing": 0,
     "best": {
@@ -525,10 +525,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduD_STM2041__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduD_STM2041__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.3,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduD_STM2041__vs__JCM30894__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduD_STM2041__vs__JCM30894__no_prefilter.tsv",
     "n_scored": 2288,
     "n_passing": 0,
     "best": {
@@ -583,7 +583,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduD_STM2041__vs__LT2__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduD_STM2041__vs__LT2__k4_top50.tsv",
    "seconds": 0.4
   },
   {
@@ -619,10 +619,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduE_STM2042__vs__YIT12067__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduE_STM2042__vs__YIT12067__k4_top50.tsv",
    "seconds": 0.2,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduE_STM2042__vs__YIT12067__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduE_STM2042__vs__YIT12067__no_prefilter.tsv",
     "n_scored": 1983,
     "n_passing": 0,
     "best": {
@@ -677,10 +677,10 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduE_STM2042__vs__JCM30894__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduE_STM2042__vs__JCM30894__k4_top50.tsv",
    "seconds": 0.2,
    "exhaustive": {
-    "table": "D:/DSH/desktop-temp/tables2b/outputs/exhaustive/LT2_pduE_STM2042__vs__JCM30894__no_prefilter.tsv",
+    "table": "outputs/outputs/exhaustive/LT2_pduE_STM2042__vs__JCM30894__no_prefilter.tsv",
     "n_scored": 2288,
     "n_passing": 0,
     "best": {
@@ -735,7 +735,7 @@
     "topn": 50,
     "score_rank": 1
    },
-   "table": "D:/DSH/desktop-temp/tables2b/outputs/candidates/LT2_pduE_STM2042__vs__LT2__k4_top50.tsv",
+   "table": "outputs/outputs/candidates/LT2_pduE_STM2042__vs__LT2__k4_top50.tsv",
    "seconds": 0.3
   }
  ],

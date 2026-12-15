@@ -7,7 +7,7 @@
 | PC.Chromosome.fasta | same DOI, file id 43019170 (*P. copri*) | not stated | 78faae56d068d37acbf4933dd22cc862 | n/a |
 | OV.Chromosome.fasta | same DOI, file id 43019173 (*O. valericigenes*) | not stated | 83829b5a8130fe7b0c74e14bc4e0d3d7 | n/a |
 
-Note on paths: `D:\DSH\...` was **not mounted** in this sandbox (`/mnt/local` exists but is empty).
+Note on paths: the local working copy was **not available** in the run environment (`/mnt/local` exists but is empty).
 The two files were therefore re-obtained from their authoritative sources. Sequence counts and
 total lengths match the stated expectations exactly (PS 1 seq / 2,368,275 bp; YIT 96 seq /
 2,121,954 bp), and both md5 values match the ones supplied in the request, which confirms
